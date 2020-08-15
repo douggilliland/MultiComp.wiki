@@ -96,8 +96,8 @@ The different folders here reflect the hardware that we have got Multicomp runni
 
 === UK101/OSI C1P Builds ===
 
-* Builds with 41KB of SRAM 
-** [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_A_ESTF_V2_EP4CE22/UK101_VGA_PS2_IntRAM(40K) Built for A_ESTF_V2_EP4CE22 card]
+* [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_A_ESTF_V2_EP4CE22/UK101_VGA_PS2_IntRAM(40K) Built for A_ESTF_V2_EP4CE22 card]
+** Builds with 41KB of SRAM 
 
 === OSI 6502 BASIC Builds ===
 
@@ -111,6 +111,15 @@ The different folders here reflect the hardware that we have got Multicomp runni
 === 6809 Builds ===
 
 * [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_A_ESTF_V2_EP4CE22/M6809_VGA_PS2_IntRAM(52K) M6809_VGA_PS2_IntRAM(52K) Built for  A_ESTF_V2_EP4CE22]
+
+== Card Specific Functions ==
+
+* Reset using K5 pushbutton (marked DEV-OE) on the card
+
+== Memory Map ==
+
+* TBD
+
 
 === 6800 Builds ===
 
