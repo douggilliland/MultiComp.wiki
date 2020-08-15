@@ -10,6 +10,9 @@
 
 == FPGA Boards ==
 
+* [[Land Boards FPGA Cards|Land Boards FPGA Cards]]
+* [[Purchased FPGA Cards|Purchased FPGA Cards]]
+
 The different folders here reflect the hardware that we have got Multicomp running on. Some of these designs are Land Boards and others are based on commercial products.
 
 === Land Boards FPGA Cards ===
