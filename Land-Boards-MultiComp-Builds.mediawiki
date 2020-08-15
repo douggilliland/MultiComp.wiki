@@ -41,6 +41,10 @@ These are the builds of MultiComp and other related FPGA Retrocomputers that Lan
 * [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_EP4CE10/Z80_VGA_PS2_UART_32K Z80_VGA_PS2_UART_32K] on_EP4CE10 FPGA Card
 * [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_EP4CE6/Z80_VGA_PS2_UART_16K Z80_VGA_PS2_UART_16K] on_EP4CE6 FPGA Card
 
+== Z80 ZX80 Builds ==
+
+* [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_RETRO-EP4CE15/ZX80 ZX80] on RETRO-EP4CE15 FPGA Card
+
 == 6809 Builds ==
 
 * [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_A_ESTF_V2_EP4CE22/M6809_VGA_PS2_IntRAM(52K) M6809_VGA_PS2_IntRAM(52K)] on A_ESTF_V2_EP4CE22 FPGA Card
