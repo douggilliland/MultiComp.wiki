@@ -34,6 +34,7 @@ These are the builds of MultiComp and other related FPGA Retrocomputers that Lan
 * [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_RETRO-EP4/Multicomp-MPM Multicomp-MPM] on RETRO-EP4 FPGA Card
 * [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_RETRO-EP4CE15/Multicomp-MPM Multicomp-MPM] on RETRO-EP4CE15 FPGA Card
 * [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_RETRO-EP4CE15_Cyclone_V/Multicomp-MPM Multicomp-MPM] on Cyclone V on RETRO-EP4CE15 FPGA Card
+* [https://github.com/douggilliland/MultiComp/tree/master/Multicomp%20(mc-2g-1024) Multicomp (mc-2g-1024)] Reference design
 
 == Z80 NASCOM BASIC Builds ==
 
