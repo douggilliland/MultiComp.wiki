@@ -29,6 +29,8 @@
 
 == Additional FPGA Support Cards ==
 
+These cards provide some of the missing functionality of the purchased FPGA card.
+
 === EP4 FPGA BREAKOUT ===
 
 * Daughtercard for
