@@ -51,6 +51,7 @@ These cards provide some of the missing functionality of the purchased FPGA card
 
 === VGAX49 ===
 
+* [http://land-boards.com/blwiki/index.php?title=VGAX49 VGAX49 Wiki page]
 * Digital VGA adapter
 * 16-bit digital video
 ** 5:6:5 (R:G:B) mapping (maximum)
@@ -60,15 +61,17 @@ These cards provide some of the missing functionality of the purchased FPGA card
 
 === SD CARD X49 ===
 
-** SD or SDHC card adapter
-** 5V to 3.3V regulator
-** 3.3V to 5V TXS0104E level shifter
-** Activity LED
+* [http://land-boards.com/blwiki/index.php?title=SD_CARD_X49 SD CARD X49 Wiki page]
+* SD or SDHC card adapter
+* 5V to 3.3V regulator
+* 3.3V to 5V TXS0104E level shifter
+* Activity LED
 
 <img src="http://land-boards.com/blwiki/images/e/ea/SDCARDX49_P935_cropped-512px.jpg"></img>
 
 === TinyPS2 === 
 
+* [http://land-boards.com/blwiki/index.php?title=TinyPS2 TinyPS2 Wiki page]
 * PS/2 keyboard or mouse to TTL Level Serial converter
 * ATTiny85
 * 115,200 baud
@@ -79,6 +82,7 @@ These cards provide some of the missing functionality of the purchased FPGA card
 
 === FTDI-49MM === 
 
+* [http://land-boards.com/blwiki/index.php?title=FTDI-49MM FTDI-49MM Wiki page]
 * FTDI FT230X IC
 * USB B connector (not micro or mini, but the beefy USB B connector)
 * FTDI compatible pinout
