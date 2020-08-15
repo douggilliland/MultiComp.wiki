@@ -35,6 +35,7 @@ These are the builds of MultiComp and other related FPGA Retrocomputers that Lan
 * [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_Cyclone%20IV%20VGA%20Card/M6809_VGA_PS2_UART_IntRAM(16K) M6809_VGA_PS2_UART_IntRAM(16K)] on vrTech Cyclone IV FPGA Card
 * [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_EP2C5/M6809_56KRAM_VGA M6809_56KRAM_VGA] on EP2C5 FPGA Card
 * [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_EP4CE10/M6809_VGA_PS2_IntRAM(32K) M6809_VGA_PS2_IntRAM(32K)] on_EP4CE10 FPGA Card
+* [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_EP4CE6/M6800_MIKBUG M6800_MIKBUG] on_EP4CE6 FPGA Card
 
 == 6800 Builds ==
 
