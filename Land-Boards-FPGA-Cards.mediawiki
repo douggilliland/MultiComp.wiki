@@ -46,3 +46,52 @@
 ** [http://land-boards.com/blwiki/index.php?title=Retro-Computer_Map_EP2_to_EP4_card Wiring is here]
 
 <img src="http://land-boards.com/blwiki/images/0/0a/BASE-EP4CE6-800pxV-197.jpg" alt="BASE-EP4 card"></img>
+
+== Additional FPGA Support Cards ==
+
+=== EP4 FPGA BREAKOUT ===
+
+* Daughtercard for
+** A-C4E6 Cyclone IV FPGA EP4CE6E22C8N Development Board
+** A-C4E10 Cyclone IV FPGA EP4CE10E22C8N Development Board
+
+<img src="http://land-boards.com/blwiki/images/7/73/EPXX-GVS-720px.JPG"></img>
+
+=== VGAX49 ===
+
+* Digital VGA adapter
+* 16-bit digital video
+** 5:6:5 (R:G:B) mapping (maximum)
+** 2:2:2 (R:G:B) mapping (option)
+
+<img src="http://land-boards.com/blwiki/images/7/7b/VGAX49_P901-cropped-720px.jpg"></img>
+
+=== SD CARD X49 ===
+
+** SD or SDHC card adapter
+** 5V to 3.3V regulator
+** 3.3V to 5V TXS0104E level shifter
+** Activity LED
+
+<img src="http://land-boards.com/blwiki/images/e/ea/SDCARDX49_P935_cropped-512px.jpg"></img>
+
+=== TinyPS2 === 
+
+* PS/2 keyboard or mouse to TTL Level Serial converter
+* ATTiny85
+* 115,200 baud
+* 49x49mm ODAS form factor
+* 4-40 mounting holes
+
+<img src="http://land-boards.com/blwiki/images/2/2d/TinyPS2_P899_cropped-720px.jpg"></img>
+
+=== FTDI-49MM === 
+
+* FTDI FT230X IC
+* USB B connector (not micro or mini, but the beefy USB B connector)
+* FTDI compatible pinout
+* 3.3V or 5V selection jumper
+* Header for 5V power distribution
+* Rx and Tx LEDs
+
+<img src="http://land-boards.com/blwiki/images/2/23/FTDI-P1746-CROPPED-720PX.jpg"></img>
