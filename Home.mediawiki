@@ -11,6 +11,8 @@ Multicomp re-creates a number of late 1970's and early 1980's era vintage comput
 
 == FPGA Boards ==
 
+MultiComp runs on our FPGA cards as well as number of commercial FPGA cards.
+
 === Land Boards FPGA cards ===
 
 [[Land Boards FPGA Cards|Land Boards FPGA Cards]] use commercial FPGA boards as daughtercards and provide the functions needed for Multicomp. Common features of the Land Board FPGA Cards include:
