@@ -7,6 +7,7 @@ These are the builds of MultiComp and other related FPGA Retrocomputers that Lan
 * [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_Cyclone%20IV%20VGA%20Card/UK101_16K_64x32_VGA_9thBit_23K UK101_16K_64x32_VGA_9thBit_23K] on vrTech Cyclone IV FPGA Card
 * [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_EP2C5/UK101_4KRAM UK101_4KRAM] on EP2C5 FPGA Card
 * [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_EP2C5/uk101_NTSC-PS2-ExtRAM uk101_NTSC-PS2-ExtRAM] on EP2C5 FPGA Card
+* [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_EP2C5/uk101_VGA-PS2-ExtRAM-115200Serial uk101_VGA-PS2-ExtRAM-115200Serial] on EP2C5 FPGA Card
 * [http://searle.x10host.com/uk101FPGA/index.html Grant's Original UK101 build] - Reference design
 
 == OSI 6502 BASIC Builds ==
