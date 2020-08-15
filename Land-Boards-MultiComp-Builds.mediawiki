@@ -29,6 +29,7 @@ These are the builds of MultiComp and other related FPGA Retrocomputers that Lan
 == Z80 MPM Builds ==
 
 * [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_RETRO-EP4/Multicomp-MPM Multicomp-MPM] on RETRO-EP4 FPGA Card
+* [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_RETRO-EP4CE15/Multicomp-MPM Multicomp-MPM] on RETRO-EP4CE15 FPGA Card
 
 == Z80 NASCOM BASIC Builds ==
 
