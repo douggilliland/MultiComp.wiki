@@ -14,7 +14,7 @@
 
 [[Land Boards FPGA Cards|Land Boards FPGA Cards]] use commercial FPGA boards as daughtercards and provide the functions needed for Multicomp. Common features of the Land Board FPGA Cards include:
 
-* Support different FPGA daughtercards including
+* Support for different FPGA daughtercards including
 ** EP2C5 - Cyclone II
 ** EP4CE6 - Cyclone IV
 ** EP4CE15 - Cyclone IV
