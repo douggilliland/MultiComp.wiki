@@ -66,6 +66,8 @@ These are the builds of MultiComp and other related FPGA Retrocomputers that Lan
 
 == 68000 Builds ==
 
+* [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_RETRO-EP4CE15/TS2_68000 TS2_68000] on RETRO-EP4CE15 FPGA Card
+
 == PDP-8 ==
 
 * [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_EP2C5/PDP-8 PDP-8] on EP2C5 FPGA Card
