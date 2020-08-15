@@ -14,6 +14,7 @@ These are the builds of MultiComp and other related FPGA Retrocomputers that Lan
 
 * [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_Cyclone%20IV%20VGA%20Card/M6502_VGA OSI 6502 BASIC MultiComp] on vrTech Cyclone IV FPGA Card
 * [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_EP2C5/M6502_VGA_PS2_ExtRAM M6502_VGA_PS2_ExtRAM] on EP2C5 FPGA Card
+* [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_EP4CE10/M6502_VGA_PS2_IntRAM(32K) M6502_VGA_PS2_IntRAM(32K)] on_EP4CE10 FPGA Card
 
 == Z80 CP/M Builds ==
 
