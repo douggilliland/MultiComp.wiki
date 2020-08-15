@@ -5,7 +5,8 @@
 ** Includes VGA, PS/2 and USB-Serial converter
 ** Driver for USB-Serial doesn't work under Windows 10 (painful workaround)
 * Very limited I/O
-** Most of the I/O pins are shared with the 16-bit Video - would require removing R-packs to gain I/O
+** Most of the I/O pins are shared with the 16-bit Video
+** Would require removing R-packs to gain I/O
 * No SD Card storage
 * No external SRAM but very large SDRAM (not support in our builds)
 ** Can make small SRAM (16KB) BASIC computers
