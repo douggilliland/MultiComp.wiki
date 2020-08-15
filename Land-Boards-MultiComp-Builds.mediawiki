@@ -4,6 +4,8 @@ These are the builds of MultiComp and other related FPGA Retrocomputers that Lan
 
 === UK101/OSI C1P Builds ===
 
+Builds of the UK-101 or Ohio Scientific C1P (SuperBoard II)
+
 ==== EP2 Builds ====
 
 * [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_EP2C5/UK101_4KRAM UK101_4KRAM] on EP2C5 FPGA Card
