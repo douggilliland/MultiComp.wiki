@@ -5,12 +5,13 @@ These are the builds of MultiComp and other related FPGA Retrocomputers that Lan
 * [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_Cyclone%20IV%20VGA%20Card/UK101_Min_Features_Set UK101_Min_Features_Set] on vrTech Cyclone IV FPGA Card
 * [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_A_ESTF_V2_EP4CE22/UK101_VGA_PS2_IntRAM(40K) UK101_VGA_PS2_IntRAM(40K)] on A_ESTF_V2_EP4CE22 FPGA Card
 * [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_Cyclone%20IV%20VGA%20Card/UK101_16K_64x32_VGA_9thBit_23K UK101_16K_64x32_VGA_9thBit_23K] on vrTech Cyclone IV FPGA Card
+* [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_EP2C5/UK101_4KRAM UK101_4KRAM] on EP2C5 FPGA Card
 * [http://searle.x10host.com/uk101FPGA/index.html Grant's Original UK101 build] - Reference design
 
 == OSI 6502 BASIC Builds ==
 
 * [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_Cyclone%20IV%20VGA%20Card/M6502_VGA OSI 6502 BASIC MultiComp] on vrTech Cyclone IV FPGA Card
-* [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_EP2C5/M6502_VGA_PS2_ExtRAM M6502_VGA_PS2_ExtRAM] on Ep2C5 FPGA Card
+* [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_EP2C5/M6502_VGA_PS2_ExtRAM M6502_VGA_PS2_ExtRAM] on EP2C5 FPGA Card
 
 == Z80 CP/M Builds ==
 
