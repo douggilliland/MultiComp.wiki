@@ -1,4 +1,4 @@
-These are the builds of MultiComp and other related FPGA Retrocomputers that Land Boards has done.
+These are the builds of MultiComp and other related FPGA Retrocomputers that Land Boards has done. The builds are organized first by CPU type and then by ROMs/Software.
 
 == 6502 ==
 
