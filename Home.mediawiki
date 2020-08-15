@@ -10,15 +10,13 @@
 
 == FPGA Boards ==
 
-Land Boards FPGA cards use commercial FPGA boards as daughtercards and provide the features needed for Multicomp.
+Land Boards FPGA cards use commercial FPGA boards as daughtercards and provide the features needed for Multicomp. The different folders here reflect the hardware that we have got Multicomp running on. Some of these designs are Land Boards and others are based on commercial products.
 
 * [[Land Boards FPGA Cards|Land Boards FPGA Cards]]
 
 Purchased FPGA cards are stand-alone cards which typically provide a subset of the features needed for Multicomp.
 
 * [[Purchased FPGA Cards|Purchased FPGA Cards]]
-
-The different folders here reflect the hardware that we have got Multicomp running on. Some of these designs are Land Boards and others are based on commercial products.
 
 
 == MultiComp Builds ==
