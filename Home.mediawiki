@@ -18,7 +18,6 @@ Purchased FPGA cards are stand-alone cards which typically provide a subset of t
 
 * [[Purchased FPGA Cards|Purchased FPGA Cards]]
 
-
 == MultiComp Builds ==
 
 * [http://searle.x10host.com/Multicomp/index.html Grant's Original MultiComp Build]
