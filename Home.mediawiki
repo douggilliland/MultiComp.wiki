@@ -20,6 +20,9 @@
 * FTDI USB to Serial or header
 * SD card socket
 * I/O connector(s)
+* Consistent 95x95mm form factor
+* 4x 6-32 mounting holes
+* Connectors brought out to one edge of the card for easy installation into chassis
 
 === Purchased FPGA cards ===
 
