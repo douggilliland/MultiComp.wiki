@@ -16,12 +16,12 @@ These are the builds of MultiComp and other related FPGA Retrocomputers that Lan
 
 == Z80 NASCOM BASIC Builds ==
 
-* [https://github.com/douggilliland/MultiComp/blob/master/MultiComp_On_Cyclone%20IV%20VGA%20Card/Z80_VGA_PS2_UART_16K/Z80_VGA.vhd] Z80_VGA_PS2_UART_16K -on vrTech Cyclone IV FPGA Card
+* [https://github.com/douggilliland/MultiComp/blob/master/MultiComp_On_Cyclone%20IV%20VGA%20Card/Z80_VGA_PS2_UART_16K/Z80_VGA.vhd Z80_VGA_PS2_UART_16K]-on vrTech Cyclone IV FPGA Card
 * [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_A_ESTF_V2_EP4CE22/Z80-BASIC-VGA-PS2-IntRAM(48K)] on A_ESTF_V2_EP4CE22
 
 == 6809 Builds ==
 
-* [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_A_ESTF_V2_EP4CE22/M6809_VGA_PS2_IntRAM(52K) M6809_VGA_PS2_IntRAM(52K) on A_ESTF_V2_EP4CE22]
+* [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_A_ESTF_V2_EP4CE22/M6809_VGA_PS2_IntRAM(52K) M6809_VGA_PS2_IntRAM(52K)] on A_ESTF_V2_EP4CE22
 * [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_Cyclone%20IV%20VGA%20Card/M6809_VGA_PS2_UART_IntRAM(16K) M6809_VGA_PS2_UART_IntRAM(16K) on vrTech Cyclone IV FPGA Card]
 
 == 6800 Builds ==
