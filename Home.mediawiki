@@ -23,9 +23,12 @@
 
 === Purchased FPGA cards ===
 
-Purchased FPGA cards are stand-alone cards which typically provide a subset of the features needed for Multicomp. Some of the cards provide very little I/O. Others have less video bits. Some have no SD Card connector.
+[[Purchased FPGA Cards|Purchased FPGA Cards]] are stand-alone cards which typically provide a subset of the features needed for Multicomp. Limitations of the purchased cards include:
 
-* [[Purchased FPGA Cards|Purchased FPGA Cards]]
+* Some of the cards provide very little I/O. 
+* Others have less video bits. Some have too many bits.
+* Some have no SD Card connector. 
+* None have any external SRAM but some have external SDRAM (not implemented in any of our designs).
 
 == MultiComp Builds ==
 
