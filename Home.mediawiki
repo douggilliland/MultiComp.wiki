@@ -45,15 +45,6 @@ Purchased FPGA cards are stand-alone cards which typically provide a subset of t
 
 * [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_A_ESTF_V2_EP4CE22/M6809_VGA_PS2_IntRAM(52K) M6809_VGA_PS2_IntRAM(52K) A_ESTF_V2_EP4CE22 build]
 
-== Card Specific Functions ==
-
-* Reset using K5 pushbutton (marked DEV-OE) on the card
-
-== Memory Map ==
-
-* TBD
-
-
 === 6800 Builds ===
 
 
