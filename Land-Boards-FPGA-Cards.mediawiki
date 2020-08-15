@@ -1,3 +1,7 @@
+<a href="https://www.tindie.com/stores/land_boards/" >
+<img src="http://land-boards.com/blwiki/images/5/51/Tindie-mediums.png" alt="Tindie Logo">
+</img></a>
+
 == MultiComp On EP2C5 ==
 
 * [http://land-boards.com/blwiki/index.php?title=EP2C5-DB Land Boards EP2C5-DB FPGA Retro-Computer card]
