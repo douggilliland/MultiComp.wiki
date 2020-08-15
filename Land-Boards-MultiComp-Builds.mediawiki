@@ -15,6 +15,7 @@ These are the builds of MultiComp and other related FPGA Retrocomputers that Lan
 
 == Z80 CP/M Builds ==
 
+* [ Z80-CPM-VGA-PS2-128KRAM]
 
 == Z80 NASCOM BASIC Builds ==
 
