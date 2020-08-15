@@ -18,7 +18,7 @@ The different folders here reflect the hardware that we have got Multicomp runni
 ** Attaches to [http://land-boards.com/blwiki/index.php?title=Cyclone_II_EP2C5_Mini_Dev_Board EP4CE6E22C8N FPGA Board]
 ** Duplicates Grant's design down to the same pin maps
 
-<img src="http://land-boards.com/blwiki/images/2/2f/EP2CS-DB-170-X4-CCA-720px.jpg" alt="EP2CS-DB card"></img>
+<img src="http://land-boards.com/blwiki/images/c/c4/P1743-720PX.jpg" alt="EP2CS-DB card"></img>
 
 === MultiComp On EP4CE6 ===
 
