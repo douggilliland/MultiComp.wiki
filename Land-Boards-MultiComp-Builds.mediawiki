@@ -24,8 +24,13 @@ These are the builds of MultiComp and other related FPGA Retrocomputers that Lan
 
 === OSI 6502 BASIC Builds ===
 
-* [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_Cyclone%20IV%20VGA%20Card/M6502_VGA OSI 6502 BASIC MultiComp] on vrTech Cyclone IV FPGA Card
+==== EP2 Builds ====
+
 * [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_EP2C5/M6502_VGA_PS2_ExtRAM M6502_VGA_PS2_ExtRAM] on EP2C5 FPGA Card
+
+==== EP4 Builds ====
+
+* [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_Cyclone%20IV%20VGA%20Card/M6502_VGA OSI 6502 BASIC MultiComp] on vrTech Cyclone IV FPGA Card
 * [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_EP4CE10/M6502_VGA_PS2_IntRAM(32K) M6502_VGA_PS2_IntRAM(32K)] on_EP4CE10 FPGA Card
 * [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_EP4CE6/M6502_VGA_PS2_IntRAM(16K) M6502_VGA_PS2_IntRAM(16K)] on_EP4CE6 FPGA Card
 
@@ -33,12 +38,19 @@ These are the builds of MultiComp and other related FPGA Retrocomputers that Lan
 
 === Z80 CP/M Builds ===
 
+==== EP2 Builds ====
+
 * [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_EP2C5/Z80-CPM-VGA-PS2-128KRAM Z80-CPM-VGA-PS2-128KRAM] on EP2C5 FPGA Card
 * [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_EP2C5/Z80-CPM-VGA-PS2-ExtRAM Z80-CPM-VGA-PS2-ExtRAM] on EP2C5 FPGA Card
+
+==== EP4 Builds ====
+
 * [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_RETRO-EP4/Z80-CPM-VGA-PS2-128KRAM Z80-CPM-VGA-PS2-128KRAM] on RETRO-EP4 FPGA Card
 * [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_RETRO-EP4CE15/Z80-CPM-VGA-PS2-64KRAM Z80-CPM-VGA-PS2-64KRAM] on RETRO-EP4CE15 FPGA Card
 
 === Z80 MPM Builds ===
+
+==== EP4 Builds ====
 
 * [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_RETRO-EP4/Multicomp-MPM Multicomp-MPM] on RETRO-EP4 FPGA Card
 * [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_RETRO-EP4CE15/Multicomp-MPM Multicomp-MPM] on RETRO-EP4CE15 FPGA Card
@@ -47,6 +59,8 @@ These are the builds of MultiComp and other related FPGA Retrocomputers that Lan
 
 === Z80 NASCOM BASIC Builds ===
 
+==== EP4 Builds ====
+
 * [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_Cyclone%20IV%20VGA%20Card/Z80_VGA_PS2_UART_16K Z80_VGA_PS2_UART_16K] on vrTech Cyclone IV FPGA FPGA Card
 * [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_A_ESTF_V2_EP4CE22/Z80-BASIC-VGA-PS2-IntRAM(48K) Z80-BASIC-VGA-PS2-IntRAM(48K)] on A_ESTF_V2_EP4CE22 FPGA Card
 * [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_EP4CE10/Z80_VGA_PS2_UART_32K Z80_VGA_PS2_UART_32K] on_EP4CE10 FPGA Card
@@ -54,15 +68,22 @@ These are the builds of MultiComp and other related FPGA Retrocomputers that Lan
 
 === Z80 ZX80 Builds ===
 
+==== EP4 Builds ====
+
 * [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_RETRO-EP4CE15/ZX80 ZX80] on RETRO-EP4CE15 FPGA Card
 
 == 6809 ==
 
 === 6809 BASIC Builds ===
 
+==== EP2 Builds ====
+
+* [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_EP2C5/M6809_56KRAM_VGA M6809_56KRAM_VGA] on EP2C5 FPGA Card
+
+==== EP4 Builds ====
+
 * [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_A_ESTF_V2_EP4CE22/M6809_VGA_PS2_IntRAM(52K) M6809_VGA_PS2_IntRAM(52K)] on A_ESTF_V2_EP4CE22 FPGA Card
 * [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_Cyclone%20IV%20VGA%20Card/M6809_VGA_PS2_UART_IntRAM(16K) M6809_VGA_PS2_UART_IntRAM(16K)] on vrTech Cyclone IV FPGA Card
-* [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_EP2C5/M6809_56KRAM_VGA M6809_56KRAM_VGA] on EP2C5 FPGA Card
 * [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_EP4CE10/M6809_VGA_PS2_IntRAM(32K) M6809_VGA_PS2_IntRAM(32K)] on_EP4CE10 FPGA Card
 * [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_EP4CE6/M6809_VGA_PS2_IntRAM(16K) M6809_VGA_PS2_IntRAM(16K)] on_EP4CE6 FPGA Card
 * [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_RETRO-EP4/M6809_VGA_PS2_RAM(56K) M6809_VGA_PS2_RAM(56K)] on RETRO-EP4 FPGA Card
@@ -72,6 +93,8 @@ These are the builds of MultiComp and other related FPGA Retrocomputers that Lan
 
 === FORTH Builds ===
 
+==== EP4 Builds ====
+
 * [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_RETRO-EP4/MultiComp_6809_by_Neal_C-2019-04-08 MultiComp_6809_by_Neal_C-2019-04-08] on RETRO-EP4 FPGA Card
 * [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_RETRO-EP4CE15/MultiComp_6809_by_Neal_C-2019-04-08 MultiComp_6809_by_Neal_C-2019-04-08] on RETRO-EP4CE15 FPGA Card
 
@@ -79,10 +102,15 @@ These are the builds of MultiComp and other related FPGA Retrocomputers that Lan
 
 === MIKBUG Builds ===
 
+==== EP2 Builds ====
+
 * [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_EP2C5/M6800_MIKBUG M6800_MIKBUG] on EP2C5 FPGA Card
 * [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_EP2C5/M6800_MIKBUG_ExtSRAM M6800_MIKBUG_ExtSRAM] on EP2C5 FPGA Card
 * [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_EP2C5/M6800_MIKBUG_ExtSRAM_MIKBUG_at_F000 M6800_MIKBUG_ExtSRAM_MIKBUG_at_F000] on EP2C5 FPGA Card
 * [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_EP2C5/M6800_MIKBUG_Serial M6800_MIKBUG_Serial] on EP2C5 FPGA Card
+
+==== EP4 Builds ====
+
 * [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_EP4CE10/M6800_MIKBUG M6800_MIKBUG] on_EP4CE10 FPGA Card
 * [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_EP4CE6/M6800_MIKBUG M6800_MIKBUG] on_EP4CE6 FPGA Card
 * [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_RETRO-EP4/M6800_MIKBUG M6800_MIKBUG] on RETRO-EP4 FPGA Card
@@ -92,8 +120,13 @@ These are the builds of MultiComp and other related FPGA Retrocomputers that Lan
 
 === TS2 Builds ===
 
+==== EP4 Builds ====
+
 * [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_RETRO-EP4CE15/TS2_68000 TS2_68000] on RETRO-EP4CE15 FPGA Card
 * [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_RETRO-EP4CE15/TS2_68000_Tutor TS2_68000_Tutor] on RETRO-EP4CE15 FPGA Card
+
+==== Cyclone V Builds ====
+
 * [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_RETRO-EP4CE15_Cyclone_V/TS2_68000 TS2_68000] on Cyclone V card on RETRO-EP4CE15 FPGA Card
 * [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_RETRO-EP4CE15_Cyclone_V/TS2_68000_128KB TS2_68000_128KB] on Cyclone V card on RETRO-EP4CE15 FPGA Card
 
@@ -108,5 +141,3 @@ These are the builds of MultiComp and other related FPGA Retrocomputers that Lan
 == R32V2020 ==
 
 * [https://github.com/douggilliland/R32V2020/tree/master/VHDL/Top_Level_Builds Top Level Builds]
-
-
