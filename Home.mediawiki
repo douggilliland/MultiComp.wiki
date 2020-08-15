@@ -18,7 +18,7 @@ Land Boards FPGA cards use commercial FPGA boards as daughtercards and provide t
 
 === Purchased FPGA cards ===
 
-Purchased FPGA cards are stand-alone cards which typically provide a subset of the features needed for Multicomp. Some of the cards provide very little I/O. Others have less video bits.
+Purchased FPGA cards are stand-alone cards which typically provide a subset of the features needed for Multicomp. Some of the cards provide very little I/O. Others have less video bits. Some have no SD Card connector.
 
 * [[Purchased FPGA Cards|Purchased FPGA Cards]]
 
