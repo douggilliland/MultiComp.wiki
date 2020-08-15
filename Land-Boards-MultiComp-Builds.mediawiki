@@ -4,18 +4,23 @@ These are the builds of MultiComp and other related FPGA Retrocomputers that Lan
 
 === UK101/OSI C1P Builds ===
 
+==== EP2 Builds ====
+
+* [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_EP2C5/UK101_4KRAM UK101_4KRAM] on EP2C5 FPGA Card
+* [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_EP2C5/uk101_VGA-PS2-ExtRAM-115200Serial uk101_VGA-PS2-ExtRAM-115200Serial] on EP2C5 FPGA Card
+* [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_EP2C5/uk101_NTSC-PS2-ExtRAM uk101_NTSC-PS2-ExtRAM] on EP2C5 FPGA Card
+
+==== EP4 Builds ====
+
 * [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_Cyclone%20IV%20VGA%20Card/UK101_Min_Features_Set UK101_Min_Features_Set] on vrTech Cyclone IV FPGA Card
 * [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_A_ESTF_V2_EP4CE22/UK101_VGA_PS2_IntRAM(40K) UK101_VGA_PS2_IntRAM(40K)] on A_ESTF_V2_EP4CE22 FPGA Card
 * [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_Cyclone%20IV%20VGA%20Card/UK101_16K_64x32_VGA_9thBit_23K UK101_16K_64x32_VGA_9thBit_23K] on vrTech Cyclone IV FPGA Card
-* [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_EP2C5/UK101_4KRAM UK101_4KRAM] on EP2C5 FPGA Card
-* [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_EP2C5/uk101_VGA-PS2-ExtRAM-115200Serial uk101_VGA-PS2-ExtRAM-115200Serial] on EP2C5 FPGA Card
 * [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_EP4CE10/UK101_VGA_PS2_IntRAM(34K) UK101_VGA_PS2_IntRAM(34K)] on_EP4CE10 FPGA Card
 * [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_EP4CE6/UK101_VGA_PS2_IntRAM(18K) UK101_VGA_PS2_IntRAM(18K)]on_EP4CE6 FPGA Card
 * [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_RETRO-EP4/UK101_41K UK101_41K] on RETRO-EP4 FPGA Card
 * [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_RETRO-EP4CE15/UK101_41K UK101_41K] on RETRO-EP4CE15 FPGA Card
 * [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_RETRO-EP4CE15/UK101_VGA_PS2_IntRAM(40K) UK101_VGA_PS2_IntRAM(40K)] on RETRO-EP4CE15 FPGA Card
 * [http://searle.x10host.com/uk101FPGA/index.html Grant's Original UK101 build] - Reference design
-* [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_EP2C5/uk101_NTSC-PS2-ExtRAM uk101_NTSC-PS2-ExtRAM] on EP2C5 FPGA Card
 
 === OSI 6502 BASIC Builds ===
 
