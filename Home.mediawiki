@@ -4,8 +4,9 @@
 
 == Land Boards FPGA Multicomp Retro-Computers ==
 
-* These are the VHDL files for our implementation of [http://searle.x10host.com/Multicomp/index.html Grant Searle's Multicomp] Retro-Computer.
-** Grant's projects re-create late 1970's and early 1980's era vintage computers using inexpensive FPGA cards.
+Multicomp is re-creations late 1970's and early 1980's era vintage computers using inexpensive FPGA cards.
+
+* These are the files for our implementations of [http://searle.x10host.com/Multicomp/index.html Grant Searle's Multicomp] Retro-Computer.
 * Our [http://land-boards.com/blwiki/index.php?title=RetroComputers Retro-Computers Wiki page is here].
 
 == FPGA Boards ==
