@@ -43,6 +43,10 @@
 
 == MultiComp Builds ==
 
+=== Our Builds ===
+
+[[Land Boards MultiComp Builds|Land Boards MultiComp Builds]]
+
 === Other's Builds ===
 
 * [http://searle.x10host.com/Multicomp/index.html Grant's Original MultiComp Build]
@@ -50,10 +54,6 @@
 * [https://github.com/nealcrook/multicomp6809 Neal Crook's 6809 Build]
 * [https://github.com/douggilliland/MultiComp/tree/master/MultiComp%20(VHDL%20Template) VHDL Pieces] - Used to make most builds
 * [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_6809_by_Neal_C-2019-04-08 Reflected here]
-
-=== Our Builds ===
-
-[[Land Boards MultiComp Builds|Land Boards MultiComp Builds]]
 
 == Other Sites ==
 
