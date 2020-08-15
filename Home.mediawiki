@@ -12,16 +12,14 @@
 
 === Land Boards FPGA cards ===
 
-Land Boards FPGA cards use commercial FPGA boards as daughtercards and provide the functions needed for Multicomp.
+[[Land Boards FPGA Cards|Land Boards FPGA Cards]] use commercial FPGA boards as daughtercards and provide the functions needed for Multicomp. Common features of the Land Board FPGA Cards include:
 
-* [[Land Boards FPGA Cards|Land Boards FPGA Cards]]
-** Common Features of the Land Board FPGA Cards
-*** External SRAM
-*** VGA Connector with resistors for 2:2:2 video
-*** PS/2 connector or header
-*** FTDI USB to Serial or header
-*** SD card socket
-*** I/O connector(s)
+* External SRAM
+* VGA Connector with resistors for 2:2:2 video
+* PS/2 connector or header
+* FTDI USB to Serial or header
+* SD card socket
+* I/O connector(s)
 
 === Purchased FPGA cards ===
 
