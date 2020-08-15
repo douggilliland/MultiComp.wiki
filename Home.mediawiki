@@ -96,8 +96,8 @@ The different folders here reflect the hardware that we have got Multicomp runni
 
 === UK101/OSI C1P Builds ===
 
+* [http://searle.x10host.com/uk101FPGA/index.html Grant's Original UK101 Build]
 * [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_A_ESTF_V2_EP4CE22/UK101_VGA_PS2_IntRAM(40K) Built for A_ESTF_V2_EP4CE22 card]
-** Builds with 41KB of SRAM 
 
 === OSI 6502 BASIC Builds ===
 
