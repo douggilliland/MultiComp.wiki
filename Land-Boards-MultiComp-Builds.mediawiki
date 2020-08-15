@@ -59,6 +59,7 @@ These are the builds of MultiComp and other related FPGA Retrocomputers that Lan
 * [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_EP4CE10/M6800_MIKBUG M6800_MIKBUG] on_EP4CE10 FPGA Card
 * [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_EP4CE6/M6800_MIKBUG M6800_MIKBUG] on_EP4CE6 FPGA Card
 * [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_RETRO-EP4/M6800_MIKBUG M6800_MIKBUG] on RETRO-EP4 FPGA Card
+* [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_RETRO-EP4CE15/M6800_MIKBUG M6800_MIKBUG] on RETRO-EP4CE15 FPGA Card
 
 == 68000 Builds ==
 
