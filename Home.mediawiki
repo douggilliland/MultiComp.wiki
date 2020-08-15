@@ -25,7 +25,6 @@ MultiComp runs on our FPGA cards as well as number of commercial FPGA cards.
 * External SRAM
 ** 128KB
 ** 512KB
-** 1MB
 * VGA Connector with resistors for 2:2:2 video
 * PS/2 connector or header
 * FTDI USB to Serial or header
