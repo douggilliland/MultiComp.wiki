@@ -50,6 +50,7 @@ These are the builds of MultiComp and other related FPGA Retrocomputers that Lan
 == 6809 FORTH Builds ==
 
 * [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_RETRO-EP4/MultiComp_6809_by_Neal_C-2019-04-08 MultiComp_6809_by_Neal_C-2019-04-08] on RETRO-EP4 FPGA Card
+* [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_RETRO-EP4CE15/MultiComp_6809_by_Neal_C-2019-04-08 MultiComp_6809_by_Neal_C-2019-04-08] on RETRO-EP4CE15 FPGA Card
 
 == 6800 Builds ==
 
