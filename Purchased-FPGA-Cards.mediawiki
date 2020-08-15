@@ -17,7 +17,7 @@
 
 * Wiki page for [http://land-boards.com/blwiki/index.php?title=A-C4E6_Cyclone_IV_FPGA_EP4CE6E22C8N_Development_Board Cyclone IV FPGA EP4CE6E22C8N Development Board]
 ** Includes VGA, PS/2 and USB-Serial converter
-* No SD Card storage can easily be built
+* No native SD Card storage but could be built using [http://land-boards.com/blwiki/index.php?title=EP4_FPGA_BREAKOUT EP4 FPGA BREAKOUT] and [http://land-boards.com/blwiki/index.php?title=SD_CARD_X49 SD CARD X49]
 * 1:1:1 video does not support 2:2:2 (bold characters under ANSI terminal)
 
 <img src="http://land-boards.com/blwiki/images/9/9a/P1715-CROPPED-720PX.jpg" alt="EP4 With VGA card"></img>
@@ -26,7 +26,7 @@
 
 * Wiki page for [http://land-boards.com/blwiki/index.php?title=A-C4E10_Cyclone_IV_FPGA_EP4CE10E22C8N_Development_Board Cyclone IV FPGA EP4CE10E22C8N Development Board]
 ** Includes VGA, PS/2 and USB-Serial converter
-* No SD Card storage can easily be built
+* No native SD Card storage but could be built using [http://land-boards.com/blwiki/index.php?title=EP4_FPGA_BREAKOUT EP4 FPGA BREAKOUT] and [http://land-boards.com/blwiki/index.php?title=SD_CARD_X49 SD CARD X49]
 * 1:1:1 video does not support 2:2:2 (bold characters under ANSI terminal)
 
 <img src="http://land-boards.com/blwiki/images/9/9a/P1715-CROPPED-720PX.jpg" alt="EP4 With VGA card"></img>
@@ -47,6 +47,7 @@ These cards provide some of the missing functionality of the purchased FPGA card
 
 === EP4 FPGA BREAKOUT ===
 
+* [http://land-boards.com/blwiki/index.php?title=EP4_FPGA_BREAKOUT Wiki page for EP4 FPGA BREAKOUT]
 * Daughtercard for
 ** [http://land-boards.com/blwiki/index.php?title=A-C4E6_Cyclone_IV_FPGA_EP4CE6E22C8N_Development_Board Cyclone IV FPGA EP4CE6E22C8N Development Board]
 ** [http://land-boards.com/blwiki/index.php?title=A-C4E10_Cyclone_IV_FPGA_EP4CE10E22C8N_Development_Board Cyclone IV FPGA EP4CE10E22C8N Development Board]
