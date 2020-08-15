@@ -30,6 +30,7 @@ These are the builds of MultiComp and other related FPGA Retrocomputers that Lan
 * [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_EP2C5/M6800_MIKBUG M6800_MIKBUG] on EP2C5 FPGA Card
 * [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_EP2C5/M6800_MIKBUG_ExtSRAM M6800_MIKBUG_ExtSRAM] on EP2C5 FPGA Card
 * [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_EP2C5/M6800_MIKBUG_ExtSRAM_MIKBUG_at_F000 M6800_MIKBUG_ExtSRAM_MIKBUG_at_F000] on EP2C5 FPGA Card
+* [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_EP2C5/M6800_MIKBUG_Serial M6800_MIKBUG_Serial] on EP2C5 FPGA Card
 
 == 68000 Builds ==
 
