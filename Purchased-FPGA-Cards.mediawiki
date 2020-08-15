@@ -9,7 +9,7 @@
 * No SD Card storage
 * No external SRAM but very large SDRAM (not support in our builds)
 ** Can make small SRAM (16KB) BASIC computers
-* Would require a mod for hardware handshake (there's a pin or two free on the I/O which could at least do RTS)
+* Would require a mod for serial hardware handshake (there's a pin or two free on the I/O which could at least do RTS)
 
 <img src="http://land-boards.com/blwiki/images/e/e6/C4_Dev_687-720px.jpg" alt="EP4 With VGA card"></img>
 
