@@ -6,7 +6,6 @@
 ** Marked as zrTech V2.00
 ** We did a [https://www.youtube.com/playlist?list=PLn__0BqzWEWPk0-VW3kEpMNA81sIbhj6n YouTube video series on this card].
 
-
 === Features for MultiComp Use ===
 
 * Includes VGA, PS/2 and USB-Serial converter
@@ -14,13 +13,22 @@
 
 === Limitations on MultiComp compatibility ===
 
-** Driver for USB-Serial doesn't work under Windows 10 (painful workaround)
 * Very limited I/O
 ** Most of the I/O pins are shared with the 16-bit Video
 ** Would require removing R-packs to gain I/O
+* Driver for USB-Serial doesn't work under Windows 10 (painful workaround)
 * No SD Card storage
 * No external SRAM but very large SDRAM (not supported yet in our builds)
 * Would require a mod for serial hardware handshake (there's a pin or two free on the I/O which could at least do RTS)
+
+=== Additional Features ===
+
+* On/Off switch - nicer than plugging/unplugging DC power cable
+* 4 pushbuttons
+* Four digit 7 Segment Display
+* IR LED
+* Buzzer
+* A/D with SMA connector
 
 == MultiComp On A4-CE6 Card ==
 
@@ -40,6 +48,8 @@
 * A lot of I/O which can be easily accessed using [http://land-boards.com/blwiki/index.php?title=EP4_FPGA_BREAKOUT EP4 FPGA BREAKOUT]
 * Serial Hardware handshake with a small rework to the card (2 wires)
 
+=== Additional Features ===
+
 == MultiComp On A4-CE10 Card ==
 
 <img src="http://land-boards.com/blwiki/images/9/9a/P1715-CROPPED-720PX.jpg" alt="EP4 With VGA card"></img>
@@ -58,6 +68,8 @@
 * A lot of I/O which can be easily accessed using [http://land-boards.com/blwiki/index.php?title=EP4_FPGA_BREAKOUT EP4 FPGA BREAKOUT]
 * Serial Hardware handshake with a small rework to the card (2 wires)
 
+=== Additional Features ===
+
 == MultiComp On A_ESTF_V2_EP4CE22 Card ==
 
 <img src="http://land-boards.com/blwiki/images/1/1f/A-ESTF_001_720px.jpg" alt="EP4 With VGA card"></img>
@@ -74,6 +86,8 @@
 * No external SRAM but very large SDRAM
 * A lot of I/O options
 * Not widely available
+
+=== Additional Features ===
 
 == Additional FPGA Support Cards ==
 
