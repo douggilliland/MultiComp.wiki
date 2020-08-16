@@ -1,5 +1,7 @@
 == MultiComp On ZrTech Cyclone IV VGA Card ==
 
+<img src="http://land-boards.com/blwiki/images/e/e6/C4_Dev_687-720px.jpg" alt="EP4 With VGA card"></img>
+
 * Wiki page for [http://land-boards.com/blwiki/index.php?title=Cyclone_IV_FPGA_EP4CE6E22C8N_Development_Board_USB_V2 Purchased EP4 FPGA card]
 ** Marked as zrTech V2.00
 
@@ -18,9 +20,9 @@
 * No external SRAM but very large SDRAM (not supported yet in our builds)
 * Would require a mod for serial hardware handshake (there's a pin or two free on the I/O which could at least do RTS)
 
-<img src="http://land-boards.com/blwiki/images/e/e6/C4_Dev_687-720px.jpg" alt="EP4 With VGA card"></img>
-
 == MultiComp On A4-CE6 Card ==
+
+<img src="http://land-boards.com/blwiki/images/9/9a/P1715-CROPPED-720PX.jpg" alt="EP4 With VGA card"></img>
 
 * Wiki page for [http://land-boards.com/blwiki/index.php?title=A-C4E6_Cyclone_IV_FPGA_EP4CE6E22C8N_Development_Board Cyclone IV FPGA EP4CE6E22C8N Development Board]
 
@@ -36,9 +38,9 @@
 * A lot of I/O which can be easily accessed using [http://land-boards.com/blwiki/index.php?title=EP4_FPGA_BREAKOUT EP4 FPGA BREAKOUT]
 * Serial Hardware handshake with a small rework to the card (2 wires)
 
-<img src="http://land-boards.com/blwiki/images/9/9a/P1715-CROPPED-720PX.jpg" alt="EP4 With VGA card"></img>
-
 == MultiComp On A4-CE10 Card ==
+
+<img src="http://land-boards.com/blwiki/images/9/9a/P1715-CROPPED-720PX.jpg" alt="EP4 With VGA card"></img>
 
 * Wiki page for [http://land-boards.com/blwiki/index.php?title=A-C4E10_Cyclone_IV_FPGA_EP4CE10E22C8N_Development_Board Cyclone IV FPGA EP4CE10E22C8N Development Board]
 
@@ -54,9 +56,9 @@
 * A lot of I/O which can be easily accessed using [http://land-boards.com/blwiki/index.php?title=EP4_FPGA_BREAKOUT EP4 FPGA BREAKOUT]
 * Serial Hardware handshake with a small rework to the card (2 wires)
 
-<img src="http://land-boards.com/blwiki/images/9/9a/P1715-CROPPED-720PX.jpg" alt="EP4 With VGA card"></img>
-
 == MultiComp On A_ESTF_V2_EP4CE22 Card ==
+
+<img src="http://land-boards.com/blwiki/images/1/1f/A-ESTF_001_720px.jpg" alt="EP4 With VGA card"></img>
 
 * Wiki page for [http://land-boards.com/blwiki/index.php?title=A-ESTF_V2_EP4CE22_Board]
 
@@ -70,8 +72,6 @@
 * No external SRAM but very large SDRAM
 * A lot of I/O options
 * Not widely available
-
-<img src="http://land-boards.com/blwiki/images/1/1f/A-ESTF_001_720px.jpg" alt="EP4 With VGA card"></img>
 
 == Additional FPGA Support Cards ==
 
@@ -88,15 +88,17 @@ These cards provide some of the missing functionality of the purchased FPGA card
 
 === VGAX49 ===
 
+<img src="http://land-boards.com/blwiki/images/7/7b/VGAX49_P901-cropped-720px.jpg"></img>
+
 * [http://land-boards.com/blwiki/index.php?title=VGAX49 VGAX49 Wiki page]
 * Digital VGA adapter
 * 16-bit digital video
 ** 5:6:5 (R:G:B) mapping (maximum)
 ** 2:2:2 (R:G:B) mapping (option)
 
-<img src="http://land-boards.com/blwiki/images/7/7b/VGAX49_P901-cropped-720px.jpg"></img>
-
 === SD CARD X49 ===
+
+<img src="http://land-boards.com/blwiki/images/e/ea/SDCARDX49_P935_cropped-512px.jpg"></img>
 
 * [http://land-boards.com/blwiki/index.php?title=SD_CARD_X49 SD CARD X49 Wiki page]
 * SD or SDHC card adapter
@@ -104,9 +106,9 @@ These cards provide some of the missing functionality of the purchased FPGA card
 * 3.3V to 5V TXS0104E level shifter
 * Activity LED
 
-<img src="http://land-boards.com/blwiki/images/e/ea/SDCARDX49_P935_cropped-512px.jpg"></img>
-
 === TinyPS2 === 
+
+<img src="http://land-boards.com/blwiki/images/2/2d/TinyPS2_P899_cropped-720px.jpg"></img>
 
 * [http://land-boards.com/blwiki/index.php?title=TinyPS2 TinyPS2 Wiki page]
 * PS/2 keyboard or mouse to TTL Level Serial converter
@@ -115,9 +117,9 @@ These cards provide some of the missing functionality of the purchased FPGA card
 * 49x49mm ODAS form factor
 * 4-40 mounting holes
 
-<img src="http://land-boards.com/blwiki/images/2/2d/TinyPS2_P899_cropped-720px.jpg"></img>
-
 === FTDI-49MM === 
+
+<img src="http://land-boards.com/blwiki/images/2/23/FTDI-P1746-CROPPED-720PX.jpg"></img>
 
 * [http://land-boards.com/blwiki/index.php?title=FTDI-49MM FTDI-49MM Wiki page]
 * FTDI FT230X IC
@@ -126,5 +128,3 @@ These cards provide some of the missing functionality of the purchased FPGA card
 * 3.3V or 5V selection jumper
 * Header for 5V power distribution
 * Rx and Tx LEDs
-
-<img src="http://land-boards.com/blwiki/images/2/23/FTDI-P1746-CROPPED-720PX.jpg"></img>
