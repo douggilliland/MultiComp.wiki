@@ -9,13 +9,14 @@ Multicomp re-creates a number of late 1970's and early 1980's era vintage comput
 * These are the files for our implementations of [http://searle.x10host.com/Multicomp/index.html Grant Searle's Multicomp] Retro-Computer.
 * Our [http://land-boards.com/blwiki/index.php?title=RetroComputers Retro-Computers Wiki page is here].
 
-=== EP2 Video Series ===
+=== Cyclone II EP2 Video Series ===
 
 [https://www.youtube.com/playlist?list=PLn__0BqzWEWMcUgzBroNNJYQP1keD--gu Video Series]
 
-=== EP4 Video Series ===
+=== Cyclone IV EP4 Video Series ===
 
 [https://www.youtube.com/playlist?list=PLn__0BqzWEWPk0-VW3kEpMNA81sIbhj6n Video Series]
+
 == FPGA Boards ==
 
 MultiComp runs on our FPGA cards as well as number of commercial FPGA cards.
