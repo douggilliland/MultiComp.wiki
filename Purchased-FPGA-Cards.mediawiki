@@ -36,7 +36,7 @@ These are cards that we have used for various Multicomp builds. They each have s
 === Features for MultiComp Use ===
 
 * Enough Internal SRAM to make small (32KB) BASIC computers
-* Includes VGA, PS/2 and CH340 USB-Serial converter
+* Includes 5:6:5 VGA, PS/2 and CH340 USB-Serial converter
 * A lot of I/O (26 pins) which can be easily accessed using [http://land-boards.com/blwiki/index.php?title=EP4_FPGA_BREAKOUT EP4 FPGA BREAKOUT]
 * LCD Display connector with additional I/O
 
@@ -64,12 +64,27 @@ These are cards that we have used for various Multicomp builds. They each have s
 
 * Includes VGA, PS/2 and USB-Serial converter
 * A lot internal SRAM (up to 56KB)
+* MicroSD card socket with card detect LED
 
 === Limitations on MultiComp compatibility ===
 
 * No external SRAM but very large SDRAM
 * A lot of I/O options
 * Not widely available
+* Has no USB-Serial Interface (has RS-232)
+
+=== Additional Features ===
+
+* A lot of I/O pins on the base board and on the FPGA board
+* Eight 7 Segment Displays
+* 3x3 matrix of pushbutton switches
+* 3 user pushbutton switches on baseboard
+* 3 user pushbutton switches on FPGA board
+* Buzzer
+* IR receiver
+* Power switch
+* 24C02 I2C EEPROM
+* 8 position DIP Switch
 
 == MultiComp On ZrTech Cyclone IV FPGA Card ==
 
@@ -102,8 +117,6 @@ These are cards that we have used for various Multicomp builds. They each have s
 * IR LED
 * Buzzer
 * A/D with SMA connector
-
-=== Additional Features ===
 
 == Additional FPGA Support Cards ==
 
