@@ -2,7 +2,7 @@ These are the builds of MultiComp and other related FPGA Retrocomputers that Lan
 
 == 6502 ==
 
-=== UK101/OSI C1P Builds ===
+=== UK101/OSI C1P or SuperBoard II Builds ===
 
 Builds of the UK-101 or Ohio Scientific C1P (SuperBoard II)
 
