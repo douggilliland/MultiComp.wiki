@@ -4,7 +4,7 @@ These are the builds of MultiComp and other related FPGA Retrocomputers that Lan
 
 === UK101/OSI C1P or SuperBoard II Builds ===
 
-Builds of the UK-101 or Ohio Scientific C1P (SuperBoard II)
+Builds of the UK-101 or Ohio Scientific C1P (SuperBoard II). The smallest FPGA can replicate the original SuperBoard II with 4KB of SRAM. A full system can be built with more capable FPGAs and external SRAM.
 
 ==== EP2 Builds ====
 
