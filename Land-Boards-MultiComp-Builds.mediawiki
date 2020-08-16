@@ -2,6 +2,12 @@ These are the builds of MultiComp and other related FPGA Retrocomputers that Lan
 
 == 6502 ==
 
+There are two builds of MultiComp for the 6502 CPU. 
+
+One includes the CEGMON Machine code monitor and has a memory mapped display. It was a different project from Multicomp in Grant's original work. It is the build to use if you want to do machine code programming.
+
+The second build is more generic to the OSI computer line. It does not have CEGMON but the display is an ANSI terminal. It was one of Grant's Multicomp builds.
+
 === UK101/OSI C1P or SuperBoard II Builds ===
 
 Builds of the UK-101 or Ohio Scientific C1P (SuperBoard II). The smallest FPGA can replicate the original SuperBoard II with 4KB of SRAM. A full system can be built with more capable FPGAs and external SRAM. Includes CEGMON machine code monitor and BASIC-in-ROM.
@@ -39,6 +45,12 @@ These OSI 6502 do not include the CEGMON monitor that the UK-101 uses. They do r
 * [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_EP4CE6/M6502_VGA_PS2_IntRAM(16K) M6502_VGA_PS2_IntRAM(16K)] on_EP4CE6 FPGA Card
 
 == Z80 ==
+
+There are a few Z80 Builds including:
+
+* CP/M 2.2 build. It supports 128KB of external SRAM.
+* NASCOM BASIC
+* Multi boot build which supports numerous OS and BASIC builds. It is a superset since it includes NASCOM BASIC, CP/M 2.2 and adds MP/M.
 
 === Z80 CP/M Builds ===
 
@@ -78,6 +90,8 @@ These OSI 6502 do not include the CEGMON monitor that the UK-101 uses. They do r
 
 == 6809 ==
 
+There are two builds for the 6809 CPU. One is a BASIC computer. The other runs FORTH and other OS choices.
+
 === 6809 BASIC Builds ===
 
 ==== EP2 Builds ====
@@ -104,6 +118,8 @@ These OSI 6502 do not include the CEGMON monitor that the UK-101 uses. They do r
 
 == 6800 ==
 
+Grant did not have an official 6800 CPU build so we targeted the classic MIKBUG ROM.
+
 === MIKBUG Builds ===
 
 ==== EP2 Builds ====
@@ -122,6 +138,8 @@ These OSI 6502 do not include the CEGMON monitor that the UK-101 uses. They do r
 
 === 68000 ===
 
+* The 68000 build supports the Teeside 2 design.
+
 === TS2 Builds ===
 
 ==== EP4 Builds ====
@@ -135,6 +153,8 @@ These OSI 6502 do not include the CEGMON monitor that the UK-101 uses. They do r
 * [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_RETRO-EP4CE15_Cyclone_V/TS2_68000_128KB TS2_68000_128KB] on Cyclone V card on RETRO-EP4CE15 FPGA Card
 
 == PDP-8 ==
+
+The PDP-8 build is based on The book Resoling a New Computer.
 
 * [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_EP2C5/PDP-8 PDP-8] on EP2C5 FPGA Card
 
