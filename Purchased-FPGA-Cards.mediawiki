@@ -39,16 +39,23 @@
 === Features for MultiComp Use ===
 
 * Enough Internal SRAm to make small (16KB) BASIC computers
-* Includes VGA, PS/2 and USB-Serial converter
+* Includes VGA, PS/2 and CH340 USB-Serial converter
+* A lot of I/O (26 pins) which can be easily accessed using [http://land-boards.com/blwiki/index.php?title=EP4_FPGA_BREAKOUT EP4 FPGA BREAKOUT]
+* LCD Display connector with additional I/O
 
 === Limitations on MultiComp compatibility ===
 
 * No native SD Card storage but could be built using [http://land-boards.com/blwiki/index.php?title=EP4_FPGA_BREAKOUT EP4 FPGA BREAKOUT] and [http://land-boards.com/blwiki/index.php?title=SD_CARD_X49 SD CARD X49]
 * 1:1:1 video does not support 2:2:2 (bold characters under ANSI terminal)
-* A lot of I/O which can be easily accessed using [http://land-boards.com/blwiki/index.php?title=EP4_FPGA_BREAKOUT EP4 FPGA BREAKOUT]
 * Serial Hardware handshake with a small rework to the card (2 wires)
 
 === Additional Features ===
+
+* 8 Digit 7 Segment Display
+* 8 position DIP switch
+* 3 User pushbuttons, 1 DEV-OE pushbutton, 1 nCONFIG pushbutton
+* 12 "Ring" LEDs - 2 removed and used for hardware handshake rework
+* 24C04 I2C EEPROM
 
 == MultiComp On A4-CE10 Card ==
 
@@ -59,16 +66,23 @@
 === Features for MultiComp Use ===
 
 * Enough Internal SRAm to make small (32KB) BASIC computers
-* Includes VGA, PS/2 and USB-Serial converter
+* Includes VGA, PS/2 and CH340 USB-Serial converter
+* A lot of I/O (26 pins) which can be easily accessed using [http://land-boards.com/blwiki/index.php?title=EP4_FPGA_BREAKOUT EP4 FPGA BREAKOUT]
+* LCD Display connector with additional I/O
 
 === Limitations on MultiComp compatibility ===
 
 * No native SD Card storage but could be built using [http://land-boards.com/blwiki/index.php?title=EP4_FPGA_BREAKOUT EP4 FPGA BREAKOUT] and [http://land-boards.com/blwiki/index.php?title=SD_CARD_X49 SD CARD X49]
 * 1:1:1 video does not support 2:2:2 (bold characters under ANSI terminal)
-* A lot of I/O which can be easily accessed using [http://land-boards.com/blwiki/index.php?title=EP4_FPGA_BREAKOUT EP4 FPGA BREAKOUT]
 * Serial Hardware handshake with a small rework to the card (2 wires)
 
 === Additional Features ===
+
+* 8 Digit 7 Segment Display
+* 8 position DIP switch
+* 3 User pushbuttons, 1 DEV-OE pushbutton, 1 nCONFIG pushbutton
+* 12 "Ring" LEDs - 2 removed and used for hardware handshake rework
+* 24C04 I2C EEPROM
 
 == MultiComp On A_ESTF_V2_EP4CE22 Card ==
 
