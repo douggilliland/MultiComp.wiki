@@ -26,7 +26,7 @@
 == MultiComp On RETRO-EP4CE15 ==
 
 * [http://land-boards.com/blwiki/index.php?title=RETRO-EP4CE15 Land Boards RETRO-EP4CE15 design]
-** Attaches to [http://land-boards.com/blwiki/index.php?title=QMTECH_EP4CE15_FPGA_Card QM Tech Cyclone |V FPGA Board] or
+** Attaches to [http://land-boards.com/blwiki/index.php?title=QMTECH_EP4CE15_FPGA_Card QM Tech Cyclone IV FPGA Board] or
 ** Attaches to [http://land-boards.com/blwiki/index.php?title=QM_Tech_Cyclone_V_FPGA_Board QM Tech Cyclone V FPGA Board]
 ** 512K Fast SRAM
 ** FTDI USB-to-Serial Interface with Hardware Handshake
