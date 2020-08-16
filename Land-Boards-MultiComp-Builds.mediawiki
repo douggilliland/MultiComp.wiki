@@ -4,7 +4,7 @@ These are the builds of MultiComp and other related FPGA Retrocomputers that Lan
 
 === UK101/OSI C1P or SuperBoard II Builds ===
 
-Builds of the UK-101 or Ohio Scientific C1P (SuperBoard II). The smallest FPGA can replicate the original SuperBoard II with 4KB of SRAM. A full system can be built with more capable FPGAs and external SRAM.
+Builds of the UK-101 or Ohio Scientific C1P (SuperBoard II). The smallest FPGA can replicate the original SuperBoard II with 4KB of SRAM. A full system can be built with more capable FPGAs and external SRAM. Includes CEGMON machine code monitor and BASIC-in-ROM.
 
 ==== EP2 Builds ====
 
@@ -25,6 +25,8 @@ Builds of the UK-101 or Ohio Scientific C1P (SuperBoard II). The smallest FPGA c
 * [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_RETRO-EP4CE15/UK101_VGA_PS2_IntRAM(40K) UK101_VGA_PS2_IntRAM(40K)] on RETRO-EP4CE15 FPGA Card
 
 === OSI 6502 BASIC Builds ===
+
+These OSI 6502 do not include the CEGMON monitor that the UK-101 uses. They do run BASIC-in-ROM.
 
 ==== EP2 Builds ====
 
