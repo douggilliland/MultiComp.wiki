@@ -23,6 +23,8 @@ MultiComp runs on our FPGA cards as well as number of commercial FPGA cards.
 
 === Land Boards FPGA cards ===
 
+<img src="http://land-boards.com/blwiki/images/0/03/P981-720px.jpg"></img>
+
 [[Land Boards FPGA Cards|Land Boards FPGA Cards]] use commercial FPGA boards as daughtercards and provide the functions needed for Multicomp. Common features of the Land Board FPGA Cards include:
 
 * Support for different FPGA daughtercards including
