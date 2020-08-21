@@ -29,6 +29,7 @@ MultiComp runs on our FPGA cards as well as number of commercial FPGA cards.
 ** EP2C5 - Cyclone II
 ** EP4CE6 - Cyclone IV
 ** EP4CE15 - Cyclone IV
+** EP4CE55 - Cyclone IV
 ** 5CEFA2F23  - Cyclone V
 * External SRAM
 ** 128KB
