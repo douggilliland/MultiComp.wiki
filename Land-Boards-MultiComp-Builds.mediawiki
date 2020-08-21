@@ -67,6 +67,7 @@ There are a few Z80 Builds including:
 === Z80 MPM Builds ===
 
 * Based on rhkoolstar's [https://www.retrobrewcomputers.org/doku.php?id=builderpages:rhkoolstar:mc-2g-1024 Multiboot Multicomp]
+** Has 6 CP/M variants as well as Grant's NASCOM “ROM” Basic. Also included are 10 extra volumes with popular applications.
 
 ==== EP4 Builds ====
 
