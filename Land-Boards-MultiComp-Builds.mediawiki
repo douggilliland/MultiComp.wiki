@@ -143,6 +143,12 @@ Grant did not have an official 6800 CPU build so we targeted the classic MIKBUG 
 
 === TS2 Builds ===
 
+* [https://github.com/douggilliland/Retro-Computers/tree/master/68000/TS2_FPGA]
+
+=== AMR 68000 with Frame Buffer ===
+
+* [https://github.com/douggilliland/Retro-Computers/tree/master/68000/TG68_AMR]
+
 ==== EP4 Builds ====
 
 * [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_RETRO-EP4CE15/TS2_68000 TS2_68000] on RETRO-EP4CE15 FPGA Card
@@ -162,7 +168,7 @@ The PDP-8 build is based on The book Resoling a New Computer.
 == PDP-11 ==
 
 * [http://land-boards.com/blwiki/index.php?title=PDP-11_on_A-ESTF_FPGA PDP-11 on A-ESTF_FPGA Wiki Page]
-* [https://github.com/douggilliland/Retro-Computers/tree/master/PDP-11/PDP2011/pdp2011/a-estf-vga PDP-11 on A_ESTF_V2_EP4CE22 FPGA Card VHDL]
+* [https://github.com/douggilliland/Retro-Computers/tree/master/PDP-11/PDP2011/PDP2011_20210216  PDP-11 on Cyclone V card]
 
 == R32V2020 - Our 32-bit RISC core ==
 
