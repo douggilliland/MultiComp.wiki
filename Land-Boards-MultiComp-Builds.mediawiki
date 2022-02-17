@@ -137,7 +137,7 @@ Grant did not have an official 6800 CPU build so we targeted the classic MIKBUG 
 * [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_RETRO-EP4/M6800_MIKBUG M6800_MIKBUG] on RETRO-EP4 FPGA Card
 * [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_RETRO-EP4CE15/M6800_MIKBUG M6800_MIKBUG] on RETRO-EP4CE15 FPGA Card
 
-=== 68000 ===
+== 68000 ==
 
 * The 68000 build supports the Teeside 2 design.
 
