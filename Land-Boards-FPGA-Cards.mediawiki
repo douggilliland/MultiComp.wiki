@@ -2,7 +2,7 @@
 <img src="http://land-boards.com/blwiki/images/5/51/Tindie-mediums.png" alt="Tindie Logo">
 </img></a>
 
-== MultiComp On EP2C5 ==
+= MultiComp On EP2C5 =
 
 * [http://land-boards.com/blwiki/index.php?title=EP2C5-DB Land Boards EP2C5-DB FPGA Retro-Computer card]
 ** Attaches to [http://land-boards.com/blwiki/index.php?title=Cyclone_II_EP2C5_Mini_Dev_Board]
@@ -10,7 +10,7 @@
 
 <img src="http://land-boards.com/blwiki/images/c/c4/P1743-720PX.jpg" alt="EP2CS-DB card"></img>
 
-== MultiComp On RETRO-EP4 ==
+= MultiComp On RETRO-EP4 =
 
 * [http://land-boards.com/blwiki/index.php?title=RETRO-EP4 Land Boards RETRO-EP4 design]
 ** Attaches to [http://land-boards.com/blwiki/index.php?title=Cyclone_II_EP2C5_Mini_Dev_Board Cyclone II EP2C5 Mini Dev Board]
@@ -23,7 +23,7 @@
 
 <img src="http://land-boards.com/blwiki/images/d/dc/RETRO-EP4_TOP_BOTTOM-720px.jpg" alt="RETRO-EP4"></img>
 
-== MultiComp On RETRO-EP4CE15 ==
+= MultiComp On RETRO-EP4CE15 =
 
 * [http://land-boards.com/blwiki/index.php?title=RETRO-EP4CE15 Land Boards RETRO-EP4CE15 design]
 ** Attaches to [http://land-boards.com/blwiki/index.php?title=QMTECH_EP4CE15_FPGA_Card QM Tech Cyclone IV FPGA Board] or
@@ -37,7 +37,7 @@
 
 <img src="http://land-boards.com/blwiki/images/0/03/P981-720px.jpg" alt="RETRO-EP4"></img>
 
-== MultiComp On BASE-EP4CE6 ==
+= MultiComp On BASE-EP4CE6 =
 
 * [http://land-boards.com/blwiki/index.php?title=BASE-EP4CE6 Land Boards BASE-EP4CE6 card] is a breakout board
 ** Attaches to [http://land-boards.com/blwiki/index.php?title=EP2C5-DB Land Boards EP2C5-DB card]
@@ -47,9 +47,9 @@
 
 <img src="http://land-boards.com/blwiki/images/0/0a/BASE-EP4CE6-800pxV-197.jpg" alt="BASE-EP4 card"></img>
 
-== Additional FPGA Support Cards ==
+= Additional FPGA Support Cards =
 
-=== EP4 FPGA BREAKOUT ===
+== EP4 FPGA BREAKOUT ==
 
 * Daughtercard for
 ** A-C4E6 Cyclone IV FPGA EP4CE6E22C8N Development Board
@@ -57,7 +57,7 @@
 
 <img src="http://land-boards.com/blwiki/images/7/73/EPXX-GVS-720px.JPG"></img>
 
-=== VGAX49 ===
+== VGAX49 ==
 
 * Digital VGA adapter
 * 16-bit digital video
@@ -66,7 +66,7 @@
 
 <img src="http://land-boards.com/blwiki/images/7/7b/VGAX49_P901-cropped-720px.jpg"></img>
 
-=== SD CARD X49 ===
+== SD CARD X49 ==
 
 ** SD or SDHC card adapter
 ** 5V to 3.3V regulator
@@ -75,7 +75,7 @@
 
 <img src="http://land-boards.com/blwiki/images/e/ea/SDCARDX49_P935_cropped-512px.jpg"></img>
 
-=== TinyPS2 === 
+== TinyPS2 ==
 
 * PS/2 keyboard or mouse to TTL Level Serial converter
 * ATTiny85
@@ -85,7 +85,7 @@
 
 <img src="http://land-boards.com/blwiki/images/2/2d/TinyPS2_P899_cropped-720px.jpg"></img>
 
-=== FTDI-49MM === 
+== FTDI-49MM ==
 
 * FTDI FT230X IC
 * USB B connector (not micro or mini, but the beefy USB B connector)
