@@ -4,6 +4,8 @@
 
 = MultiComp On EP2C5 =
 
+<img src="http://land-boards.com/blwiki/images/c/c4/P1743-720PX.jpg" alt="EP2CS-DB card"></img>
+
 * [http://land-boards.com/blwiki/index.php?title=EP2C5-DB Land Boards EP2C5-DB FPGA Retro-Computer card]
 ** Attaches to [http://land-boards.com/blwiki/index.php?title=Cyclone_II_EP2C5_Mini_Dev_Board Cyclone II EP2C5 Mini Dev Board]
 ** Duplicates Grant's design down to the same pin maps
@@ -27,9 +29,10 @@
 * Mounts [http://land-boards.com/blwiki/index.php?title=Cyclone_II_EP2C5_Mini_Dev_Board Cyclone II EP2C5 Mini Dev Board]
 ** [https://www.ebay.com/sch/i.html?_from=R40&_trksid=m570.l1313&_nkw=EP2c5+fpga+board&_sacat=0&LH_TitleDesc=0&_osacat=0&_odkw=EP2+fpga EP2C5T144C8N FPGA Card] - Ebay listing
 
-<img src="http://land-boards.com/blwiki/images/c/c4/P1743-720PX.jpg" alt="EP2CS-DB card"></img>
-
 = MultiComp On RETRO-EP4CE15 =
+
+<img src="<img src="http://land-boards.com/blwiki/images/8/8f/RETRO-EP4CE15-REV4-BLACK-P1464-720PX.jpg"></img>
+" alt="RETRO-EP4"></img>
 
 * 1MB SRAM
 ** [http://www.issi.com/WW/pdf/62-65WV10248EALL-BLL.pdf IS62WV10248EBLL-45TLI], SRAM. Async, 1Mbx8, 45ns
@@ -68,10 +71,9 @@
 ** [https://www.aliexpress.com/item/1000006622149.html 5CEFA2F23 Cyclone V FPGA Card] (tested)
 ** [https://www.aliexpress.com/item/1005001782703399.html 5CEFA5F23 Cyclone V FPGA Card] (untested)
 
-<img src="<img src="http://land-boards.com/blwiki/images/8/8f/RETRO-EP4CE15-REV4-BLACK-P1464-720PX.jpg"></img>
-" alt="RETRO-EP4"></img>
-
 = MultiComp On RETRO-EP4 =
+
+<img src="http://land-boards.com/blwiki/images/d/dc/RETRO-EP4_TOP_BOTTOM-720px.jpg" alt="RETRO-EP4"></img>
 
 * [http://land-boards.com/blwiki/index.php?title=RETRO-EP4 Land Boards RETRO-EP4 design]
 ** Attaches to [http://land-boards.com/blwiki/index.php?title=Cyclone_II_EP2C5_Mini_Dev_Board Cyclone II EP2C5 Mini Dev Board]
@@ -82,9 +84,9 @@
 * 5V Power Module
 * Lot of I/O connections
 
-<img src="http://land-boards.com/blwiki/images/d/dc/RETRO-EP4_TOP_BOTTOM-720px.jpg" alt="RETRO-EP4"></img>
-
 = MultiComp On BASE-EP4CE6 =
+
+<img src="http://land-boards.com/blwiki/images/0/0a/BASE-EP4CE6-800pxV-197.jpg" alt="BASE-EP4 card"></img>
 
 * [http://land-boards.com/blwiki/index.php?title=BASE-EP4CE6 Land Boards BASE-EP4CE6 card] is a breakout board
 ** Attaches to [http://land-boards.com/blwiki/index.php?title=EP2C5-DB Land Boards EP2C5-DB card]
@@ -92,37 +94,37 @@
 *** Can do up to 16K of Internal SRAM
 ** [http://land-boards.com/blwiki/index.php?title=Retro-Computer_Map_EP2_to_EP4_card Wiring is here]
 
-<img src="http://land-boards.com/blwiki/images/0/0a/BASE-EP4CE6-800pxV-197.jpg" alt="BASE-EP4 card"></img>
-
 = Additional FPGA Support Cards =
 
 == EP4 FPGA BREAKOUT ==
+
+<img src="http://land-boards.com/blwiki/images/7/73/EPXX-GVS-720px.JPG"></img>
 
 * Daughtercard for
 ** A-C4E6 Cyclone IV FPGA EP4CE6E22C8N Development Board
 ** A-C4E10 Cyclone IV FPGA EP4CE10E22C8N Development Board
 
-<img src="http://land-boards.com/blwiki/images/7/73/EPXX-GVS-720px.JPG"></img>
-
 == VGAX49 ==
+
+<img src="http://land-boards.com/blwiki/images/7/7b/VGAX49_P901-cropped-720px.jpg"></img>
 
 * Digital VGA adapter
 * 16-bit digital video
 ** 5:6:5 (R:G:B) mapping (maximum)
 ** 2:2:2 (R:G:B) mapping (option)
 
-<img src="http://land-boards.com/blwiki/images/7/7b/VGAX49_P901-cropped-720px.jpg"></img>
-
 == SD CARD X49 ==
-
-** SD or SDHC card adapter
-** 5V to 3.3V regulator
-** 3.3V to 5V TXS0104E level shifter
-** Activity LED
 
 <img src="http://land-boards.com/blwiki/images/e/ea/SDCARDX49_P935_cropped-512px.jpg"></img>
 
+* SD or SDHC card adapter
+* 5V to 3.3V regulator
+* 3.3V to 5V TXS0104E level shifter
+* Activity LED
+
 == TinyPS2 ==
+
+<img src="http://land-boards.com/blwiki/images/2/2d/TinyPS2_P899_cropped-720px.jpg"></img>
 
 * PS/2 keyboard or mouse to TTL Level Serial converter
 * ATTiny85
@@ -130,9 +132,9 @@
 * 49x49mm ODAS form factor
 * 4-40 mounting holes
 
-<img src="http://land-boards.com/blwiki/images/2/2d/TinyPS2_P899_cropped-720px.jpg"></img>
-
 == FTDI-49MM ==
+
+<img src="http://land-boards.com/blwiki/images/2/23/FTDI-P1746-CROPPED-720PX.jpg"></img>
 
 * FTDI FT230X IC
 * USB B connector (not micro or mini, but the beefy USB B connector)
@@ -140,5 +142,3 @@
 * 3.3V or 5V selection jumper
 * Header for 5V power distribution
 * Rx and Tx LEDs
-
-<img src="http://land-boards.com/blwiki/images/2/23/FTDI-P1746-CROPPED-720PX.jpg"></img>
