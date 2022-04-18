@@ -2,7 +2,7 @@
 <img src="http://land-boards.com/blwiki/images/5/51/Tindie-mediums.png" alt="Tindie Logo">
 </img></a>
 
-= Land Boards FPGA Multicomp Retro-Computers =
+= FPGA Multicomp Retro-Computers =
 
 * [http://searle.x10host.com/Multicomp/index.html Grant Searle's Multicomp] re-creates a number of late 1970's and early 1980's era vintage computers using inexpensive FPGA cards
 * [http://land-boards.com/blwiki/index.php?title=RetroComputers Land Boards Retro-Computing Wiki page is here]
