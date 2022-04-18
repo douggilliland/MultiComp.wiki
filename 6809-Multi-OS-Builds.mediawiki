@@ -1,3 +1,12 @@
 = 6809 Multi-OS Builds =
 
-* [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_RETRO-EP4CE15/MultiComp_6809_by_Neal_C-2019-04-08 6809]
+* [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_RETRO-EP4CE15/MultiComp_6809_by_Neal_C-2019-04-08 Build on EP4CE15 card]
+* [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_QMTECH_EP4CE15_Starter_Kit/MultiComp_6809_by_Neal_C-2019-04-08 Build on EP4CE15 Starter card]
+* [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_RETRO-EP4/MultiComp_6809_by_Neal_C-2019-04-08 Build on EP4CE6 card] (RETRO-EP4)
+* [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_RETRO-EP4CE15/MultiComp_6809_by_Neal_C-2019-04-08 Build on EP4CE15 card]
+* [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_RETRO-EP4CE15_Cyclone_V/MultiComp_6809_by_Neal_C-2019-04-08 Build on Cyclone V card]
+* [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_RETRO-EP4CE15_Cyclone_V_InBox/MultiComp_6809_by_Neal_C-2019-04-08 Build on Cyclone V card] in box
+
+= Others =
+
+* [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_6809_by_Neal_C-2019-04-08 Neal's original files]
