@@ -30,8 +30,8 @@
 
 = FPGA Boards =
 
-* MultiComp runs on [[Land-Boards-FPGA-Cards|Land Boards FPGA cards]] as well as number of commercial FPGA cards
-* [[Purchased FPGA Cards|Purchased FPGA Cards]] are stand-alone cards which typically provide a subset of the features needed for Multicomp. Limitations of the purchased cards include:
+* [[Land-Boards-FPGA-Cards|Land Boards FPGA cards]]
+* [[Purchased FPGA Cards|Purchased FPGA Cards]]
 
 = Videos =
 
