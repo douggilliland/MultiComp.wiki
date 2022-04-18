@@ -32,7 +32,6 @@
 = MultiComp On RETRO-EP4CE15 =
 
 <img src="<img src="http://land-boards.com/blwiki/images/8/8f/RETRO-EP4CE15-REV4-BLACK-P1464-720PX.jpg"></img>
-" alt="RETRO-EP4"></img>
 
 * 1MB SRAM
 ** [http://www.issi.com/WW/pdf/62-65WV10248EALL-BLL.pdf IS62WV10248EBLL-45TLI], SRAM. Async, 1Mbx8, 45ns
