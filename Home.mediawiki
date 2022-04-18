@@ -30,41 +30,9 @@
 
 = FPGA Boards =
 
-MultiComp runs on our FPGA cards as well as number of commercial FPGA cards
-
-== Land Boards FPGA cards ==
-
-<img src="http://land-boards.com/blwiki/images/8/8f/RETRO-EP4CE15-REV4-BLACK-P1464-720PX.jpg"></img>
-
-[[Land Boards FPGA Cards|Land Boards FPGA Cards]] use commercial FPGA boards as daughtercards and provide the functions needed for Multicomp. Common features of the Land Board FPGA Cards include:
-
-* Support for different FPGA daughtercards including
-** EP2C5 - Cyclone II
-** EP4CE6 - Cyclone IV
-** EP4CE15 - Cyclone IV
-** EP4CE55 - Cyclone IV
-** 5CEFA2F23  - Cyclone V
-* External SRAM
-** 128KB
-** 512KB
-** 1MB
-* VGA Connector with resistors for 2:2:2 video
-* PS/2 connector or header
-* FTDI USB to Serial or header
-* SD card socket
-* I/O connector(s)
-* Consistent 95x95mm form factor
-* 4x 6-32 mounting holes
-* Connectors brought out to one edge of the card for easy installation into chassis
-
+* MultiComp runs on [[Land-Boards-FPGA-Cards|Land Boards FPGA cards]] as well as number of commercial FPGA cards
 == Purchased FPGA cards ==
-
-[[Purchased FPGA Cards|Purchased FPGA Cards]] are stand-alone cards which typically provide a subset of the features needed for Multicomp. Limitations of the purchased cards include:
-
-* Some of the cards provide very little I/O. 
-* Others have less video bits. Some have too many bits.
-* Some have no SD Card connector. 
-* None have any external SRAM but some have external SDRAM (not implemented in any of our designs).
+* [[Purchased FPGA Cards|Purchased FPGA Cards]] are stand-alone cards which typically provide a subset of the features needed for Multicomp. Limitations of the purchased cards include:
 
 = Videos =
 
