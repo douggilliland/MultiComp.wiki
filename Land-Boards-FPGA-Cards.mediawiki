@@ -4,16 +4,6 @@
 
 = MultiComp On EP2C5 =
 
-* [http://land-boards.com/blwiki/index.php?title=EP2C5-DB Land Boards EP2C5-DB FPGA Retro-Computer card]
-** Attaches to [http://land-boards.com/blwiki/index.php?title=Cyclone_II_EP2C5_Mini_Dev_Board]
-** Duplicates Grant's design down to the same pin maps
-* [https://github.com/douggilliland/MultiComp/wiki Full MultiComp Support] of classic 8-bit Retrocomputers
-** [https://github.com/douggilliland/MultiComp/wiki/Land-Boards-MultiComp-Builds#Z80 Z80]
-** [https://github.com/douggilliland/MultiComp/wiki/Land-Boards-MultiComp-Builds#6502 6502]
-** [https://github.com/douggilliland/MultiComp/wiki/Land-Boards-MultiComp-Builds#6809 6809]
-** [https://github.com/douggilliland/MultiComp/wiki/Land-Boards-MultiComp-Builds#6800 6800]
-* Mounts [http://land-boards.com/blwiki/index.php?title=Cyclone_II_EP2C5_Mini_Dev_Board Cyclone II EP2C5 Mini Dev Board]
-** [https://www.ebay.com/sch/i.html?_from=R40&_trksid=m570.l1313&_nkw=EP2c5+fpga+board&_sacat=0&LH_TitleDesc=0&_osacat=0&_odkw=EP2+fpga EP2C5T144C8N FPGA Card] - Ebay listing
 * 6 bit video on VGA (2:2:2 R:G:B)
 * 128KB of SRAM for banked use in CP/M
 * PS/2 Keyboard Mini-DIN connector
@@ -24,29 +14,21 @@
 * 2x 8-bit ports with Power/Ground
 * SD Card (Full size, some builds support SDHC cards)
 * DC power jack (on FPGA card)
-
-<img src="http://land-boards.com/blwiki/images/c/c4/P1743-720PX.jpg" alt="EP2CS-DB card"></img>
-
-= MultiComp On RETRO-EP4CE15 =
-
-* [http://land-boards.com/blwiki/index.php?title=RETRO-EP4CE15 Land Boards RETRO-EP4CE15 design]
-** Attaches to [http://land-boards.com/blwiki/index.php?title=QMTECH_EP4CE15_FPGA_Card QM Tech Cyclone IV FPGA Board] or
-** Attaches to [http://land-boards.com/blwiki/index.php?title=QM_Tech_Cyclone_V_FPGA_Board QM Tech Cyclone V FPGA Board]
+* [http://land-boards.com/blwiki/index.php?title=EP2C5-DB Land Boards EP2C5-DB FPGA Retro-Computer card]
+** Attaches to [http://land-boards.com/blwiki/index.php?title=Cyclone_II_EP2C5_Mini_Dev_Board]
+** Duplicates Grant's design down to the same pin maps
 * [https://github.com/douggilliland/MultiComp/wiki Full MultiComp Support] of classic 8-bit Retrocomputers
 ** [https://github.com/douggilliland/MultiComp/wiki/Land-Boards-MultiComp-Builds#Z80 Z80]
 ** [https://github.com/douggilliland/MultiComp/wiki/Land-Boards-MultiComp-Builds#6502 6502]
 ** [https://github.com/douggilliland/MultiComp/wiki/Land-Boards-MultiComp-Builds#6809 6809]
 ** [https://github.com/douggilliland/MultiComp/wiki/Land-Boards-MultiComp-Builds#6800 6800]
-* Other builds
-** [https://github.com/douggilliland/Retro-Computers/tree/master/68000/TS2_FPGA TeeSide II 68000 Build]
-** [https://github.com/douggilliland/Retro-Computers/tree/master/68000/TG68_AMR 68000 Build]
-** [https://github.com/douggilliland/Retro-Computers/tree/master/PDP-11/PDP2011/pdp2011 pdp2011 - PDP-11 Build]
-** [https://github.com/douggilliland/R32V2020/wiki R32V2020 RISC CPU] - Our design
-* Supports Cyclone IV or Cyclone V FPGA Cards by [https://qmtechchina.aliexpress.com/store/4486047?spm=a2g0o.detail.1000061.1.49a65e3auUBf33 QMTECH]
-** [https://www.aliexpress.com/item/32949281189.html EP4CE15 Cyclone IV FPGA Card] (tested)
-** [https://www.aliexpress.com/item/4001310584093.html EP4CE55 Cyclone IV FPGA Card] (untested)
-** [https://www.aliexpress.com/item/1000006622149.html 5CEFA2F23 Cyclone V FPGA Card] (tested)
-** [https://www.aliexpress.com/item/1005001782703399.html 5CEFA5F23 Cyclone V FPGA Card] (untested)
+* Mounts [http://land-boards.com/blwiki/index.php?title=Cyclone_II_EP2C5_Mini_Dev_Board Cyclone II EP2C5 Mini Dev Board]
+** [https://www.ebay.com/sch/i.html?_from=R40&_trksid=m570.l1313&_nkw=EP2c5+fpga+board&_sacat=0&LH_TitleDesc=0&_osacat=0&_odkw=EP2+fpga EP2C5T144C8N FPGA Card] - Ebay listing
+
+<img src="http://land-boards.com/blwiki/images/c/c4/P1743-720PX.jpg" alt="EP2CS-DB card"></img>
+
+= MultiComp On RETRO-EP4CE15 =
+
 * 1MB SRAM
 ** [http://www.issi.com/WW/pdf/62-65WV10248EALL-BLL.pdf IS62WV10248EBLL-45TLI], SRAM. Async, 1Mbx8, 45ns
 ** For banked use in CP/M and as RAM Disk in other 8-bit micro designs
@@ -65,6 +47,25 @@
 * 95x95mm form factor card
 * 4x 6-32 mounting holes
 * Low Profile
+* [http://land-boards.com/blwiki/index.php?title=RETRO-EP4CE15 Land Boards RETRO-EP4CE15 design]
+** Attaches to [http://land-boards.com/blwiki/index.php?title=QMTECH_EP4CE15_FPGA_Card QM Tech Cyclone IV FPGA Board] or
+** Attaches to [http://land-boards.com/blwiki/index.php?title=QM_Tech_Cyclone_V_FPGA_Board QM Tech Cyclone V FPGA Board]
+* [https://github.com/douggilliland/MultiComp/wiki Full MultiComp Support] of classic 8-bit Retrocomputers
+** [https://github.com/douggilliland/MultiComp/wiki/Land-Boards-MultiComp-Builds#Z80 Z80]
+** [https://github.com/douggilliland/MultiComp/wiki/Land-Boards-MultiComp-Builds#6502 6502]
+** [https://github.com/douggilliland/MultiComp/wiki/Land-Boards-MultiComp-Builds#6809 6809]
+** [https://github.com/douggilliland/MultiComp/wiki/Land-Boards-MultiComp-Builds#6800 6800]
+* Other builds
+** [https://github.com/douggilliland/Retro-Computers/tree/master/68000/TS2_FPGA TeeSide II 68000 Build]
+** [https://github.com/douggilliland/Retro-Computers/tree/master/68000/TG68_AMR 68000 Build]
+** [https://github.com/douggilliland/Retro-Computers/tree/master/PDP-11/PDP2011/pdp2011 pdp2011 - PDP-11 Build]
+** [https://github.com/douggilliland/R32V2020/wiki R32V2020 RISC CPU] - Our design
+* Supports Cyclone IV or Cyclone V FPGA Cards by [https://qmtechchina.aliexpress.com/store/4486047?spm=a2g0o.detail.1000061.1.49a65e3auUBf33 QMTECH]
+** [https://www.aliexpress.com/item/32949281189.html EP4CE15 Cyclone IV FPGA Card] (tested)
+** [https://www.aliexpress.com/item/4001310584093.html EP4CE55 Cyclone IV FPGA Card] (untested)
+** [https://www.aliexpress.com/item/1000006622149.html 5CEFA2F23 Cyclone V FPGA Card] (tested)
+** [https://www.aliexpress.com/item/1005001782703399.html 5CEFA5F23 Cyclone V FPGA Card] (untested)
+
 <img src="<img src="http://land-boards.com/blwiki/images/8/8f/RETRO-EP4CE15-REV4-BLACK-P1464-720PX.jpg"></img>
 " alt="RETRO-EP4"></img>
 
