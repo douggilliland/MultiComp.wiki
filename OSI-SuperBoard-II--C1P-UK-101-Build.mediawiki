@@ -1,4 +1,4 @@
 = OSI C1P/SuperBoard II/UK101 Builds =
 
 * [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_RETRO-EP4CE15/UK101_VGA_PS2_IntRAM(40K) Build on RETRO-EP4CE15]
-* [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_A_ESTF_V2_EP4CE22 Build on ESTF V2 EP4CE22]
+* [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_A_ESTF_V2_EP4CE22/UK101_VGA_PS2_IntRAM(40K) Build on ESTF V2 EP4CE22]
