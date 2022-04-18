@@ -17,7 +17,7 @@
 * SD Card (Full size, some builds support SDHC cards)
 * DC power jack (on FPGA card)
 * [http://land-boards.com/blwiki/index.php?title=EP2C5-DB Land Boards EP2C5-DB FPGA Retro-Computer card]
-** Attaches to [http://land-boards.com/blwiki/index.php?title=Cyclone_II_EP2C5_Mini_Dev_Board]
+** Attaches to [http://land-boards.com/blwiki/index.php?title=Cyclone_II_EP2C5_Mini_Dev_Board Cyclone II EP2C5 Mini Dev Board]
 ** Duplicates Grant's design down to the same pin maps
 * [https://github.com/douggilliland/MultiComp/wiki Full MultiComp Support] of classic 8-bit Retrocomputers
 ** [https://github.com/douggilliland/MultiComp/wiki/Land-Boards-MultiComp-Builds#Z80 Z80]
