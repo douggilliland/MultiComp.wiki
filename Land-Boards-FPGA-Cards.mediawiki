@@ -4,8 +4,10 @@
 
 = MultiComp On EP2C5 =
 
-* 6 bit video on VGA (2:2:2 R:G:B)
-* 128KB of SRAM for banked use in CP/M
+* VGA
+** 6 bit video VGA (2:2:2 R:G:B)
+* External SRAM
+** 128KB of SRAM for banked use in CP/M
 * PS/2 Keyboard Mini-DIN connector
 * Connector for serial ports
 ** Can attach inexpensive FTDI USB to serial converter
