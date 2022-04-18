@@ -2,7 +2,7 @@
 <img src="http://land-boards.com/blwiki/images/5/51/Tindie-mediums.png" alt="Tindie Logo">
 </img></a>
 
-== Land Boards FPGA Multicomp Retro-Computers ==
+= Land Boards FPGA Multicomp Retro-Computers =
 
 Multicomp re-creates a number of late 1970's and early 1980's era vintage computers using inexpensive FPGA cards.
 
@@ -10,29 +10,19 @@ Multicomp re-creates a number of late 1970's and early 1980's era vintage comput
 * [http://land-boards.com/blwiki/index.php?title=RetroComputers Land Boards Retro-Computers Wiki page]
 ** [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_RETRO-EP4CE15/UK101_VGA_PS2_IntRAM(40K) OSI C1P/SuperBoard II/UK101 Builds (6502)]
 
-== Builds ==
-
-* [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_Cyclone%20IV%20VGA%20Card/M6502_VGA OSI 6502]
-* [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_RETRO-EP4CE15/Z80-CPM-VGA-PS2-64KRAM Z80 CP/M]
-* [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_RETRO-EP4CE15_Cyclone_V/Multicomp-MPM Z80 Multicomp]
-* [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_EP4CE6/Z80_VGA_PS2_UART_16K Z80 NASCOM]
-* [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_RETRO-EP4CE15/MultiComp_6809_by_Neal_C-2019-04-08 6809]
-* [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_RETRO-EP4CE15/M6800_MIKBUG 6800 MIKBUG]
-
-
-=== Cyclone II EP2 Video Series ===
+= Cyclone II EP2 Video Series =
 
 [https://www.youtube.com/playlist?list=PLn__0BqzWEWMcUgzBroNNJYQP1keD--gu Video Series]
 
-=== Cyclone IV EP4 Video Series ===
+= Cyclone IV EP4 Video Series =
 
 [https://www.youtube.com/playlist?list=PLn__0BqzWEWPk0-VW3kEpMNA81sIbhj6n Video Series]
 
-== FPGA Boards ==
+= FPGA Boards =
 
 MultiComp runs on our FPGA cards as well as number of commercial FPGA cards.
 
-=== Land Boards FPGA cards ===
+= Land Boards FPGA cards =
 
 <img src="http://land-boards.com/blwiki/images/0/03/P981-720px.jpg"></img>
 
@@ -56,7 +46,7 @@ MultiComp runs on our FPGA cards as well as number of commercial FPGA cards.
 * 4x 6-32 mounting holes
 * Connectors brought out to one edge of the card for easy installation into chassis
 
-=== Purchased FPGA cards ===
+= Purchased FPGA cards =
 
 [[Purchased FPGA Cards|Purchased FPGA Cards]] are stand-alone cards which typically provide a subset of the features needed for Multicomp. Limitations of the purchased cards include:
 
@@ -65,13 +55,20 @@ MultiComp runs on our FPGA cards as well as number of commercial FPGA cards.
 * Some have no SD Card connector. 
 * None have any external SRAM but some have external SDRAM (not implemented in any of our designs).
 
-== MultiComp Builds ==
+= MultiComp Builds =
 
-=== Our Builds ===
+== Our Builds ==
 
 [[Land Boards MultiComp Builds|Land Boards MultiComp Builds]]
+* [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_Cyclone%20IV%20VGA%20Card/M6502_VGA OSI 6502]
+* [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_RETRO-EP4CE15/Z80-CPM-VGA-PS2-64KRAM Z80 CP/M]
+* [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_RETRO-EP4CE15_Cyclone_V/Multicomp-MPM Z80 Multicomp]
+* [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_EP4CE6/Z80_VGA_PS2_UART_16K Z80 NASCOM]
+* [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_RETRO-EP4CE15/MultiComp_6809_by_Neal_C-2019-04-08 6809]
+* [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_RETRO-EP4CE15/M6800_MIKBUG 6800 MIKBUG]
 
-=== Other's Builds ===
+
+== Other's Builds ==
 
 * [http://searle.x10host.com/Multicomp/index.html Grant's Original MultiComp Build]
 ** [https://github.com/douggilliland/MultiComp/tree/master/MultiComp-GS_Files Reflected here] - Grant's site goes down frequently
@@ -79,19 +76,19 @@ MultiComp runs on our FPGA cards as well as number of commercial FPGA cards.
 * [https://github.com/douggilliland/MultiComp/tree/master/MultiComp%20(VHDL%20Template) VHDL Pieces] - Used to make most builds
 * [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_6809_by_Neal_C-2019-04-08 Reflected here]
 
-== Other Sites ==
+= Other Sites =
 
 * [https://www.retrobrewcomputers.org/doku.php?id=boards:sbc:multicomp:start Retrobrewing Multicomp forum] - covers Neal Crooks's 6809 based extensions as well as various hardware builds
 * [https://github.com/nealcrook/multicomp6809 Neal Crook's page is here]
 
-== Ownership ==
+= Ownership =
 
 * Some of these files such as FPGA designs and software libraries were created by others.
 ** There may be newer versions of these libraries "out there".
 ** Some libraries even have the same names but don't work the same.
 * Many of these files were created by me based on the work of others.
 
-=== Warning ===
+= Warning =
 
 * Use at your own risk.
 ** If you brick your part or it melt to a puddle, it's on you not me.
