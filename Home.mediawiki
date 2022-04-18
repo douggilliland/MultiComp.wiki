@@ -6,8 +6,10 @@
 
 Multicomp re-creates a number of late 1970's and early 1980's era vintage computers using inexpensive FPGA cards.
 
-* These are the files for our implementations of [http://searle.x10host.com/Multicomp/index.html Grant Searle's Multicomp] Retro-Computer.
-* [http://land-boards.com/blwiki/index.php?title=RetroComputers Land Boards Retro-Computers Wiki page]
+* These are the VHDL files for our implementation of [http://searle.x10host.com/Multicomp/index.html Grant Searle's Multicomp] Retro-Computer
+** Grant's projects re-create late 1970's and early 1980's era vintage computers using inexpensive FPGA cards.
+* Our [http://land-boards.com/blwiki/index.php?title=RetroComputers RetroComputing Wiki page is here].
+* [https://www.facebook.com/groups/663409440836492 MultiComp Facebook group]
 ** [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_RETRO-EP4CE15/UK101_VGA_PS2_IntRAM(40K) OSI C1P/SuperBoard II/UK101 Builds (6502)]
 
 = MultiComp Builds =
