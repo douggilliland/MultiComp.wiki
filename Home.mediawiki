@@ -26,13 +26,14 @@
 ** [https://github.com/douggilliland/MultiComp/tree/master/MultiComp-GS_Files Reflected here] - Grant's site goes down frequently
 * [https://github.com/nealcrook/multicomp6809 Neal Crook's 6809 Build]
 * [https://github.com/douggilliland/MultiComp/tree/master/MultiComp%20(VHDL%20Template) VHDL Pieces] - Used to make most builds
-* [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_6809_by_Neal_C-2019-04-08 Reflected here]
+** [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_6809_by_Neal_C-2019-04-08 Reflected here]
 
 = FPGA Boards =
 
-MultiComp runs on our FPGA cards as well as number of commercial FPGA cards.
+MultiComp runs on our FPGA cards as well as number of commercial FPGA cards
 
 == Land Boards FPGA cards ==
+
 <img src="http://land-boards.com/blwiki/images/8/8f/RETRO-EP4CE15-REV4-BLACK-P1464-720PX.jpg"></img>
 
 [[Land Boards FPGA Cards|Land Boards FPGA Cards]] use commercial FPGA boards as daughtercards and provide the functions needed for Multicomp. Common features of the Land Board FPGA Cards include:
@@ -46,6 +47,7 @@ MultiComp runs on our FPGA cards as well as number of commercial FPGA cards.
 * External SRAM
 ** 128KB
 ** 512KB
+** 1MB
 * VGA Connector with resistors for 2:2:2 video
 * PS/2 connector or header
 * FTDI USB to Serial or header
