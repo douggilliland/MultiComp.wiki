@@ -16,6 +16,7 @@
 ** [[OSI SuperBoard II//C1P/UK-101 Build|OSI SuperBoard II//C1P/UK-101 Builds]]
 ** [[OSI 6502 Builds]]
 ** [[Z80 CP/M builds]]
+** [[Z80 Multi-OS builds]]
 ** [[Z80 NASCOM BASIC builds]]
 ** [[6809 Multi-OS Builds]]
 ** [[6809 BASIC Builds]]
