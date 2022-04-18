@@ -7,6 +7,23 @@
 * [http://land-boards.com/blwiki/index.php?title=EP2C5-DB Land Boards EP2C5-DB FPGA Retro-Computer card]
 ** Attaches to [http://land-boards.com/blwiki/index.php?title=Cyclone_II_EP2C5_Mini_Dev_Board]
 ** Duplicates Grant's design down to the same pin maps
+* [https://github.com/douggilliland/MultiComp/wiki Full MultiComp Support] of classic 8-bit Retrocomputers
+** [https://github.com/douggilliland/MultiComp/wiki/Land-Boards-MultiComp-Builds#Z80 Z80]
+** [https://github.com/douggilliland/MultiComp/wiki/Land-Boards-MultiComp-Builds#6502 6502]
+** [https://github.com/douggilliland/MultiComp/wiki/Land-Boards-MultiComp-Builds#6809 6809]
+** [https://github.com/douggilliland/MultiComp/wiki/Land-Boards-MultiComp-Builds#6800 6800]
+* Mounts [[Cyclone II EP2C5 Mini Dev Board]]
+** [https://www.ebay.com/sch/i.html?_from=R40&_trksid=m570.l1313&_nkw=EP2c5+fpga+board&_sacat=0&LH_TitleDesc=0&_osacat=0&_odkw=EP2+fpga EP2C5T144C8N FPGA Card] - Ebay listing
+* 6 bit video on VGA (2:2:2 R:G:B)
+* 128KB of SRAM for banked use in CP/M
+* PS/2 Keyboard Mini-DIN connector
+* Connector for serial ports
+** Can attach inexpensive FTDI USB to serial converter
+*** Also, [http://land-boards.com/blwiki/index.php?title=FTDI-49MM Land Boards FTDI-49MM]
+** Supports hardware handshake (out) for high speed serial
+* 2x 8-bit ports with Power/Ground
+* SD Card (Full size, some builds support SDHC cards)
+* DC power jack (on FPGA card)
 
 <img src="http://land-boards.com/blwiki/images/c/c4/P1743-720PX.jpg" alt="EP2CS-DB card"></img>
 
