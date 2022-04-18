@@ -17,7 +17,7 @@
 ** [[OSI 6502 Builds]]
 ** [[Z80 CP/M builds]]
 ** [[Z80 NASCOM BASIC builds]]
-** [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_RETRO-EP4CE15/MultiComp_6809_by_Neal_C-2019-04-08 6809]
+** [[6809 Multi-OS Builds]]
 ** [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_RETRO-EP4CE15/M6800_MIKBUG 6800 MIKBUG]
 
 == Other's Builds ==
