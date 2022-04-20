@@ -5,7 +5,7 @@
 * [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_RETRO-EP4/Z80-CPM-VGA-PS2-128KRAM Build on EP4CE6 card] (RETRO-EP4)
 * [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_RETRO-EP4CE15/Z80-CPM-VGA-PS2-64KRAM Build on EP4CE15 card]
 
-== Multi-Comp Software Development Tools ==
+== Z80 Software Development Tools ==
 
 * [https://github.com/douggilliland/Retro-Computers/wiki/Z80-Software-Development Z80 Software Development]
 
