@@ -1,6 +1,5 @@
 = 6800 MIKBUG Builds =
 
-* [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_RETRO-EP4CE15/M6800_MIKBUG Build on EP4CE15 card]
 * [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_EP2C5/M6800_MIKBUG Build on EP2C5 card]
 * [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_EP4CE10/M6800_MIKBUG Build on EP4CE10 card]
 * [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_EP4CE6/M6800_MIKBUG Build on EP4CE6 card]
