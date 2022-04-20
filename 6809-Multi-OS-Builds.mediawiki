@@ -6,7 +6,7 @@
 * [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_RETRO-EP4CE15_Cyclone_V/MultiComp_6809_by_Neal_C-2019-04-08 Build on Cyclone V card]
 * [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_RETRO-EP4CE15_Cyclone_V_InBox/MultiComp_6809_by_Neal_C-2019-04-08 Build on Cyclone V card] (RETRO-EP4CE15 in box)
 
-== Multi-Comp Software Development Tools ==
+== 6809 Software Development Tools ==
 
 * [https://github.com/douggilliland/Retro-Computers/wiki/6809-Software-Development 6809 Software Development]
 
