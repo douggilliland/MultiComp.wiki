@@ -21,6 +21,7 @@
 ** [[6809 Multi-OS Builds]]
 ** [[6809 BASIC Builds]]
 ** [[6800 MIKBUG Builds]]
+** [[6800 FigForth Builds]]
 
 == Other's Builds ==
 
