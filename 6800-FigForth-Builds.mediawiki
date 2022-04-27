@@ -5,6 +5,7 @@
 ** [http://searle.hostei.com/grant/Multicomp/index.html Grant Searle's "multicomp" page]
 * Grant did not have a 6800 ROM
 ** This build uses a figForth ROM
+* [https://hackaday.io/project/170126-mikbug-on-multicomp Hackaday page - see logs
 
 Changes to this code by Doug Gilliland 2022
 
