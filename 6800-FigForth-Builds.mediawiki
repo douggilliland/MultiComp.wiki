@@ -68,3 +68,12 @@
 * [http://www.forth.org/ Forth Interest Group]
 * [http://www.forth.org/svfig/ Silicon Valley Forth Interest Group]
 * [http://www.forth.org/KimHarris/KimHarris.html Kim Harris' Forth Course]
+* [https://hackaday.io/project/170126-mikbug-on-multicomp MIKBUG on MultiComp] - Hackaday page
+* [https://github.com/douggilliland/Retro-Computers/blob/master/6800/fig-FORTH/figFORTH_InROM/README.mediawiki FigForth Wiki page]
+* [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_RETRO-EP4CE15/M6800_figForth FigForth FPGA files]
+* [https://github.com/douggilliland/Retro-Computers/tree/master/6800/fig-FORTH/figFORTH_InROM FigForth Software Build]
+* [https://www.forth.com/starting-forth/ Starting Forth book] - Brodie
+* [https://sourceforge.net/projects/thinking-forth/files/reprint/rel-1.0/ Thinking Forth] by Leo Brodie
+* [https://www.forth.com/resources/forth-programming-language/ The Evolution of Forth] - History and internals of Forth
+* [https://www.forth.com/forth-books/jfar-archives/ Journal of Forth Application and Research]
+* [http://www.jimbrooks.org/archive/programming/forth/FIG-FORTH_internals.php FIG-FORTH internals]
