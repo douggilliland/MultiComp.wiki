@@ -28,7 +28,6 @@ Changes to this code by Doug Gilliland 2022
 
 * [http://land-boards.com/blwiki/index.php?title=Front_Panel_for_8_Bit_Computers_V2 Wiki page]
 * Monitors Address/Data when in Run mode
-
 * PB31 - RUN - (Upper left pushbutton) - Run/Halt (Upper left LED on for Run)
 * PB30 - RESET CPU
 * PB29 - STEP - Not yet implemented
