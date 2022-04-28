@@ -5,7 +5,7 @@
 ** [http://searle.hostei.com/grant/Multicomp/index.html Grant Searle's "multicomp" page]
 * Grant did not have a 6800 ROM
 ** This build uses a figForth ROM
-* [https://hackaday.io/project/170126-mikbug-on-multicomp Hackaday page - see logs
+* [https://hackaday.io/project/170126-mikbug-on-multicomp Hackaday page] - see logs
 * Changes to this code by Doug Gilliland 2022
 
 = Features =
@@ -35,7 +35,7 @@
 * PB26 - INCADR - Increment address - Function depend on Enable Write Data and Set Address Mode controls
 ** Ignored if Set Address is selected
 ** If Enable Write Data is selected, Write data then Increment address
-** If Enable Write Data is not selectedrwise increment read address and read next location
+** If Enable Write Data is not selected, otherwise increment read address and read next location
 * PB25 - SETDAT - Enable Write Data control - Bottom row of pushbuttons controls write of data to memory
 * PB24 - SETADR - Set Address Mode control - Middle two rows of pushbuttons control LEDs
 
