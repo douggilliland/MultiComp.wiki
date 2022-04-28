@@ -23,7 +23,7 @@
 * 1MB External SRAM
 * MMU1, MMU2 Memory management register control window
 
-= Front Panel controls Internal memory =
+= Front Panel Controls Internal memory =
 
 * [http://land-boards.com/blwiki/index.php?title=Front_Panel_for_8_Bit_Computers_V2 Wiki page]
 * Monitors Address/Data when in Run mode
