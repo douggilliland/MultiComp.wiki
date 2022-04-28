@@ -1,3 +1,28 @@
+= 6800 FigForth Running Under SmithBUG =
+
+* Original MultiComp design is copyright by Grant Searle 2014
+** [http://searle.hostei.com/grant/ Grant Searle's web site]
+** [http://searle.hostei.com/grant/Multicomp/index.html Grant Searle's "multicomp" page]
+* Grant did not have a 6800 ROM
+* This build loads under SmithBUG
+* [https://hackaday.io/project/170126-mikbug-on-multicomp Hackaday page] - see logs
+* Changes to this code by Doug Gilliland 2022
+
+== Features ==
+
+* MC6800 CPU
+** Runs at 25 MHz for internal SRAM and Peripherals
+** Runs at 16.7 MHz for external SRAM
+* ROM - Running SmithBUG from back in the day
+** [https://github.com/douggilliland/Retro-Computers/tree/master/6800/fig-FORTH/figForth_SmithBUG FigForth Under SmithBUG repo]
+* J3 jumper selects either built-in VDU or Serial port
+* VDU - ANSI terminal (default = jumper removed)
+** XGA 80x25 character display
+** PS/2 keyboard
+* MC6850 ACIA UART
+* 1MB External SRAM
+* MMU1, MMU2 Memory management register control window
+
 = 6800 FigForth in ROM =
 
 * Original MultiComp design is copyright by Grant Searle 2014
@@ -8,7 +33,7 @@
 * [https://hackaday.io/project/170126-mikbug-on-multicomp Hackaday page] - see logs
 * Changes to this code by Doug Gilliland 2022
 
-= Features =
+== Features ==
 
 * MC6800 CPU
 ** Runs at 25 MHz for internal SRAM and Peripherals
