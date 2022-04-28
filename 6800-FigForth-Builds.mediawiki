@@ -50,6 +50,8 @@
 
 = Front Panel Controls =
 
+<img src="http://land-boards.com/blwiki/images/f/fe/FrontPanel-01-Front-3D-controls.png"></img>
+
 * [http://land-boards.com/blwiki/index.php?title=Front_Panel_for_8_Bit_Computers_V2 Wiki page]
 * Monitors Address/Data when in Run mode
 * PB31 - RUN - (Upper left pushbutton) - Run/Halt (Upper left LED on for Run)
